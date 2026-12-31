@@ -1,0 +1,389 @@
+{
+ "id": "2026-12-31-aksam",
+ "tarih": "31 Aralık 2026",
+ "gun": "Perşembe",
+ "baski": "Akşam bülteni",
+ "yil": 2026,
+ "acilis": {
+  "yazi": "Sayın seyirciler, yılın son bülteni."
+ },
+ "kapanis": {
+  "baslik": "İYİ SENELER",
+  "yazi": "Haberler bu kadar. Mutlu yıllar."
+ },
+ "soru": "Hangi haberi 1992’den izleyelim?",
+ "genel": [
+  "asgari-ucret",
+  "otv",
+  "yeni-yil",
+  "borsa",
+  "hava"
+ ],
+ "haberler": [
+  {
+   "tur": "haber",
+   "slug": "erzurum-kaza",
+   "hassas": true,
+   "baslik": "ERZURUM’DA OTOBÜS KAZASI: 23 ÖLÜ",
+   "kabartma": "ERZURUM",
+   "renk": "koyu",
+   "gorsel": "yol",
+   "panel": [
+    "TORTUM’DA KAZA"
+   ],
+   "bant": [
+    "23 CAN KAYBI",
+    "26 YARALI"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Erzurum’un Tortum ilçesinde sabaha karşı bir tur otobüsü şarampole yuvarlandı. 23 kişi hayatını kaybetti, 26 kişi yaralandı.",
+     "oku": "Erzurum'un Tortum ilçesinde sabaha karşı bir tur otobüsü şarampole yuvarlandı. Yirmi üç kişi hayatını kaybetti, yirmi altı kişi yaralandı."
+    },
+    {
+     "yazi": "Otobüs Diyarbakır’dan Tiflis’e gidiyordu. Vali Aydın Baruş, üç yaralının durumunun kritik olduğunu bildirdi. Soruşturma sürüyor."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Erzurum’da tur otobüsü şarampole yuvarlandı."
+    },
+    {
+     "yazi": "23 kişi hayatını kaybetti, 26 kişi yaralandı.",
+     "oku": "Yirmi üç kişi hayatını kaybetti, yirmi altı kişi yaralandı."
+    }
+   ],
+   "kaynak": [
+    [
+     "Anadolu Ajansı",
+     "https://www.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-26-kisi-yaralandi/4176367"
+    ],
+    [
+     "NTV",
+     "https://www.ntv.com.tr/gundem/erzurumda-tur-otobusu-ucuruma-yuvarlandi-en-az-23-can-kaybi-1758061"
+    ]
+   ],
+   "reels": "Erzurum Tortum'daki otobüs kazasında 23 kişi hayatını kaybetti, 26 kişi yaralandı.",
+   "x_video": "Erzurum Tortum'daki otobüs kazasında 23 kişi hayatını kaybetti, 26 kişi yaralandı.",
+   "x_metin": [
+    "Erzurum'un Tortum ilçesinde sabaha karşı şarampole yuvarlanan tur otobüsünde 23 kişi hayatını kaybetti, 26 kişi yaralandı. Hayatını kaybedenlerin yakınlarına başsağlığı, yaralılara acil şifalar diliyoruz.",
+    "Tortum'daki kazada Diyarbakır'dan Tiflis'e giden otobüs şarampole yuvarlandı. Vali Aydın Baruş üç yaralının durumunun kritik olduğunu bildirdi. Soruşturma sürüyor. (AA)"
+   ]
+  },
+  {
+   "tur": "haber",
+   "slug": "asgari-ucret",
+   "baslik": "YENİ ASGARİ ÜCRET YARIN BAŞLIYOR",
+   "kabartma": "36.521",
+   "renk": "mavi",
+   "gorsel": "fabrika",
+   "panel": [
+    "YENİ ASGARİ ÜCRET"
+   ],
+   "bant": [
+    "YARINDAN İTİBAREN"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Yeni asgari ücret yarın yürürlüğe giriyor. Net tutar 36 bin 521 lira 10 kuruş oluyor.",
+     "oku": "Yeni asgari ücret yarın yürürlüğe giriyor. Net tutar otuz altı bin beş yüz yirmi bir lira on kuruş oluyor."
+    },
+    {
+     "yazi": "Artış yüzde 30 dolayında. Aralık ayının karşılığı olarak ocakta yatan ücretlerde ise eski tutar geçerli.",
+     "oku": "Artış yüzde otuz dolayında. Aralık ayının karşılığı olarak ocakta yatan ücretlerde ise eski tutar geçerli."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Asgari ücret yarından itibaren net 36 bin 521 lira.",
+     "oku": "Asgari ücret yarından itibaren net otuz altı bin beş yüz yirmi bir lira."
+    },
+    {
+     "yazi": "Aralık ayının ücretinde ise eski tutar geçerli."
+    }
+   ],
+   "kaynak": [
+    [
+     "Milli Gazete",
+     "https://www.milligazete.com.tr/2027-zamli-asgari-ucret-ocakta-mi-subatta-mi-odenecek-2027-zamli-asgari-ucret-hangi-ay-alinacak"
+    ],
+    [
+     "Memurlar.net",
+     "https://www.memurlar.net/haber/1188082/yeni-asgari-ucret-sonrasi-2027-de-hangi-odemeler-artacak.html"
+    ]
+   ],
+   "reels": "Yeni asgari ücret yarın yürürlüğe giriyor: net 36.521 lira.\n\nBu bülteni hatırlayan birini etiketle.\n\n#90lar #nostalji #asgariücret #haber",
+   "x_video": "Yeni asgari ücret 1992'de haber olsaydı:",
+   "x_metin": [
+    "Yeni asgari ücret yarın başlıyor.\n\nNet: 36.521,10 TL\nBrüt: 42.966 TL\nArtış: yaklaşık yüzde 30\n\nOcak başında yatan aralık ücretinde eski tutar geçerli.",
+    "Ocak başında hesabına yatan ücret eski tutardan olabilir. Sebebi basit: o para aralık ayının karşılığı. Yeni asgari ücret 1 Ocak'tan sonraki çalışma için geçerli."
+   ]
+  },
+  {
+   "tur": "haber",
+   "slug": "otv",
+   "baslik": "AKARYAKITTA OTOMATİK ÖTV ARTIŞI YOK",
+   "kabartma": "ÖTV",
+   "renk": "kirmizi",
+   "gorsel": "benzin",
+   "panel": [
+    "OTOMATİK ARTIŞ YOK"
+   ],
+   "bant": [
+    "İLK ALTI AY",
+    "AKARYAKITTA ARTIŞ YOK"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Akaryakıtta beklenen vergi artışı durduruldu. Sabit ÖTV tutarları yeni yılın ilk altı ayında otomatik artmayacak.",
+     "oku": "Akaryakıtta beklenen vergi artışı durduruldu. Sabit ö te ve tutarları yeni yılın ilk altı ayında otomatik artmayacak."
+    },
+    {
+     "yazi": "Sigarada ise vergi oranı yüzde 40’a indi, sabit vergi 28 lira 5 kuruş oldu. Kararlar 4 Ocak’ta yürürlüğe giriyor.",
+     "oku": "Sigarada ise vergi oranı yüzde kırka indi, sabit vergi yirmi sekiz lira beş kuruş oldu. Kararlar dört Ocak'ta yürürlüğe giriyor."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Akaryakıtta otomatik vergi artışı durduruldu."
+    },
+    {
+     "yazi": "Karar yeni yılın ilk altı ayını kapsıyor."
+    }
+   ],
+   "kaynak": [
+    [
+     "Doviz.com",
+     "https://haber.doviz.com/gundem-haberleri/akaryakit-ve-sigarada-otv-kararlari-resmi-gazete-de/976861"
+    ],
+    [
+     "Karar",
+     "https://www.karar.com/ekonomi-haberleri/2027de-akaryakit-ve-tutune-otomatik-zam-kalkti-sigarada-otv-yuzde-40a-2093793"
+    ]
+   ],
+   "reels": "Akaryakıtta otomatik ÖTV artışı ilk altı ay yok.\n\n1992'de benzin kuyruğunu hatırlayan var mı?\n\n#90lar #nostalji #akaryakıt #haber",
+   "x_video": "Akaryakıttaki ÖTV kararı 1992'de haber olsaydı:",
+   "x_metin": [
+    "Akaryakıtta sabit ÖTV, 2027'nin ilk altı ayında otomatik artmayacak. Sigarada oran yüzde 42'den 40'a indi, sabit vergi 28,05 TL oldu. Kararlar 4 Ocak'ta yürürlükte.",
+    "Akaryakıtta duran şey otomatik ÖTV artışı. Pompa fiyatı petrol ve kura bağlı olarak yine değişebilir."
+   ]
+  },
+  {
+   "tur": "haber",
+   "slug": "yeni-yil",
+   "baslik": "DÜNYA 2027’YE GİRMEYE BAŞLADI",
+   "kabartma": "2027",
+   "renk": "altin",
+   "gorsel": "kutlama",
+   "panel": [
+    "DÜNYA YENİ YILDA"
+   ],
+   "bant": [
+    "İLK KUTLAMA",
+    "AUCKLAND’DA"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Dünya 2027’ye girmeye başladı. Yeni yılı karşılayan ilk büyük şehir Yeni Zelanda’nın Auckland kenti oldu.",
+     "oku": "Dünya iki bin yirmi yediye girmeye başladı. Yeni yılı karşılayan ilk büyük şehir Yeni Zelanda'nın Okland kenti oldu."
+    },
+    {
+     "yazi": "Sidney ise bugüne kadarki en büyük havai fişek gösterisini yaptı. Gösteride 9 tondan fazla havai fişek kullanıldı.",
+     "oku": "Sidney ise bugüne kadarki en büyük havai fişek gösterisini yaptı. Gösteride dokuz tondan fazla havai fişek kullanıldı."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "2027’ye ilk giren büyük şehir Auckland oldu.",
+     "oku": "İki bin yirmi yediye ilk giren büyük şehir Okland oldu."
+    },
+    {
+     "yazi": "Sidney’de dokuz tondan fazla havai fişek atıldı."
+    }
+   ],
+   "kaynak": [
+    [
+     "PBS / AP",
+     "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations"
+    ],
+    [
+     "Irish Times",
+     "https://www.irishtimes.com/world/2026/12/31/in-pictures-new-zealand-samoa-and-tonga-welcome-in-2027/"
+    ]
+   ],
+   "reels": "2027 önce Auckland'a geldi, sıra bizde.\n\nYeni yıla kiminle giriyorsun? Etiketle.\n\n#90lar #nostalji #yılbaşı #2027",
+   "x_video": "Yılbaşı haberini 1992'den izliyoruz:",
+   "x_metin": [
+    "2027 dünyaya Pasifik'ten giriş yaptı. İlk büyük şehir Auckland oldu, Sidney dokuz tondan fazla havai fişekle bugüne kadarki en büyük gösterisini yaptı.",
+    "Biz geri sayımı beklerken Auckland çoktan 2027'de. Gelecekten haber isteyen var mı?"
+   ]
+  },
+  {
+   "tur": "piyasa",
+   "slug": "borsa",
+   "baslik": "BORSA YILI ARTIYLA KAPATTI",
+   "kabartma": "BORSA",
+   "renk": "yesil",
+   "panel": [
+    "BORSA ARTIYLA KAPADI"
+   ],
+   "tablo": [
+    [
+     "BIST 100",
+     "11.762,39"
+    ],
+    [
+     "DOLAR",
+     "51,84"
+    ],
+    [
+     "EURO",
+     "54,87"
+    ],
+    [
+     "GRAM ALTIN",
+     "6.055"
+    ]
+   ],
+   "cumleler": [
+    {
+     "yazi": "Borsa İstanbul yılın son gününü yüzde 2,13 artışla 11.762 puandan kapattı. Yıllık kazanç yüzde 4,45 oldu.",
+     "oku": "Borsa İstanbul yılın son gününü yüzde iki virgül on üç artışla on bir bin yedi yüz altmış iki puandan kapattı. Yıllık kazanç yüzde dört virgül kırk beş oldu."
+    },
+    {
+     "yazi": "Dolar 51 lira 84 kuruş, euro 54 lira 87 kuruş. Gram altın 6 bin 55 lira.",
+     "oku": "Dolar elli bir lira seksen dört kuruş, euro elli dört lira seksen yedi kuruş. Gram altın altı bin elli beş lira."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Borsa yılın son gününde yüzde 2,13 yükseldi.",
+     "oku": "Borsa yılın son gününde yüzde iki virgül on üç yükseldi."
+    },
+    {
+     "yazi": "Dolar 51,84, gram altın 6 bin 55 lira.",
+     "oku": "Dolar elli bir lira seksen dört kuruş, gram altın altı bin elli beş lira."
+    }
+   ],
+   "kaynak": [
+    [
+     "Doviz.com",
+     "https://haber.doviz.com/borsa-haberleri/borsa-istanbul-haftayi-guclu-yukselisle-tamamladi-bist-100-endeksi-yuzde-6-22-kazandirdi/977196"
+    ],
+    [
+     "Bloomberg HT",
+     "https://www.bloomberght.com/piyasa-ozeti-31-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799390"
+    ]
+   ],
+   "reels": "Yılın son piyasa tablosu, 1992 ekranında.\n\nYatırım tavsiyesi değildir.\n\n#90lar #nostalji #borsa #altın",
+   "x_video": "2026'nın son borsa kapanışı, 1992 ekranında:",
+   "x_metin": [
+    "2026'nın son kapanışı:\n\nBIST 100: 11.762,39 (+%2,13)\nDolar: 51,84\nEuro: 54,87\nGram altın: 6.055\n\nYatırım tavsiyesi değildir.",
+    "BIST 100, 2026'yı yüzde 4,45 kazançla kapattı. Yılın son gününde endeksteki 100 hissenin 88'i yükseldi. Yatırım tavsiyesi değildir."
+   ]
+  },
+  {
+   "tur": "spor",
+   "slug": "lukaku",
+   "baslik": "LUKAKU, CELTA VIGO YOLUNDA",
+   "kabartma": "SPOR",
+   "renk": "yesil",
+   "gorsel": "saha",
+   "panel": [
+    "LUKAKU AYRILIYOR MU?"
+   ],
+   "bant": [
+    "TRANSFER HENÜZ",
+    "KESİNLEŞMEDİ"
+   ],
+   "cumleler": [
+    {
+     "yazi": "İspanyol basınına göre Fenerbahçeli Romelu Lukaku, Celta Vigo ile mali konularda anlaştı.",
+     "oku": "İspanyol basınına göre Fenerbahçeli Romelu Lukaku, Selta Vigo ile mali konularda anlaştı."
+    },
+    {
+     "yazi": "Transfer henüz kesinleşmedi. Belçikalı golcünün önce Fenerbahçe ile sözleşmesini feshetmesi gerekiyor."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "İspanyol basınına göre Lukaku, Celta Vigo ile anlaştı.",
+     "oku": "İspanyol basınına göre Lukaku, Selta Vigo ile anlaştı."
+    },
+    {
+     "yazi": "Transfer henüz kesinleşmedi."
+    }
+   ],
+   "kaynak": [
+    [
+     "Yeni Asır",
+     "https://www.yeniasir.com.tr/spor/fenerbahce/2026/12/31/fenerbahceye-lukaku-mujdesi"
+    ]
+   ],
+   "reels": "Lukaku gidiyor mu, kalıyor mu? Transfer henüz kesin değil.\n\nFenerbahçeli arkadaşını etiketle.\n\n#90lar #nostalji #fenerbahçe #lukaku",
+   "x_video": "Lukaku haberi 1992'de yayınlansaydı:",
+   "x_metin": [
+    "AS'ın haberine göre Lukaku, Celta Vigo ile mali konularda anlaştı. Transfer henüz kesin değil: önce Fenerbahçe ile sözleşmesinin feshi gerekiyor.",
+    "Lukaku bu sezon Fenerbahçe'de 23 maçta 2 gol, 4 asist yaptı. İspanyol basınına göre yeni durağı Celta Vigo olabilir. Doğru karar mı?"
+   ]
+  },
+  {
+   "tur": "hava",
+   "slug": "hava",
+   "baslik": "HAVA DURUMU",
+   "gun": "YARIN",
+   "derece": {
+    "İSTANBUL": 12,
+    "ANKARA": 8,
+    "İZMİR": 14,
+    "ANTALYA": 18,
+    "ADANA": 16,
+    "KONYA": 7
+   },
+   "kar": [
+    "VAN",
+    "HAKKARİ"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Yeni yılın ilk gününde yurdun büyük bölümünde yağış beklenmiyor. İzmir çevresinde sağanak, Van ve Hakkari’de kar var."
+    },
+    {
+     "yazi": "Yarın İstanbul 12, Ankara 8, İzmir 14 derece.",
+     "oku": "Yarın İstanbul on iki, Ankara sekiz, İzmir on dört derece."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Yılın ilk günü İzmir’de sağanak, Van ve Hakkari’de kar var."
+    },
+    {
+     "yazi": "İstanbul 12, Ankara 8 derece.",
+     "oku": "İstanbul on iki, Ankara sekiz derece."
+    }
+   ],
+   "kaynak": [
+    [
+     "Karar",
+     "https://www.karar.com/guncel-haberler/meteoroloji-duyurdu-cumadan-itibaren-yeni-yagisli-sistem-geliyor-2093289"
+    ],
+    [
+     "GZT",
+     "https://www.gzt.com/gundem/yeni-yilin-ilk-gununde-hava-nasil-olacak-meteoroloji-31-aralik-ve-1-ocak-tahminlerini-acikladi-4294677"
+    ]
+   ],
+   "reels": "Yılın ilk gününün havası, harita eskisi gibi.\n\nSenin şehrinde hava nasıl?\n\n#90lar #nostalji #havadurumu #yılbaşı",
+   "x_video": "Yarının hava durumu, 1992 haritasıyla:",
+   "x_metin": [
+    "Yılın ilk günü hava:\n\nİstanbul 12°\nAnkara 8°\nİzmir 14°, sağanak\nAntalya 18°\nAdana 16°\nKonya 7°\n\nVan ve Hakkari'de kar bekleniyor.",
+    "2027'nin ilk sabahında üç büyük şehirde kar beklenmiyor. Kar görmek isteyenlerin adresi Van ve Hakkari."
+   ]
+  }
+ ],
+ "reels_genel": "2026'nın son haberleri 1992'de yayınlansaydı?\n\nBu bülteni hatırlayan birini etiketle. Sıradaki haberi sen seç.\n\n#90lar #nostalji #retro #yılbaşı #haber",
+ "x_video_genel": "2026'nın son bülteni, 1992 ekranında:",
+ "x_genel": [
+  "2026'nın son akşamı, kısa özet:\n\n• Asgari ücret yarından itibaren 36.521 TL\n• Akaryakıtta altı ay otomatik ÖTV artışı yok\n• BIST 100 yılı 11.762'den kapattı\n• 2027'ye ilk giren büyük şehir Auckland",
+  "2026'dan tek bir haberi 1992 bülteninde izleyecek olsan hangisi olurdu?"
+ ]
+}
