@@ -3,7 +3,7 @@
 Bugünün gerçek haberlerini 1992 televizyon ekranında sunan retro bülten. Sabah ve akşam birer baskı çıkar.
 
 - **`index.html`**: son bülten. Dosyayı indirip tarayıcıda aç, "Yayını başlat"a bas.
-- **[Releases](../../releases)**: her baskının Reels videoları, X videoları ve kapakları. Genel bülten ve her haber için ayrı.
+- **[medya-sabah](../../tree/medya-sabah)** ve **[medya-aksam](../../tree/medya-aksam)** dalları: son sabah ve son akşam baskısının Reels videoları, X videoları, kapakları ve metinleri. Genel bülten ve her haber için ayrı. Her gün üzerine yazılır.
 - **`arsiv/<baskı>/metinler.md`**: paylaşım metinleri, X metin gönderileri ve kaynaklar.
 - **`veri/`**: baskıların verisi. **`GOREV.md`**: yeni baskı hazırlama rehberi.
 
