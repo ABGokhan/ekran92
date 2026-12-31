@@ -19,3 +19,6 @@ window.__kare=(cap,t,kapak)=>{frame();
  return[R1.toDataURL('image/jpeg',.9),R2.toDataURL('image/jpeg',.9)]};
 /* kapak: parazitsiz, renkli tek kare */
 window.__kapak=(i,cap)=>{__cut(i,0,1,9);t0=clock()-9;bw=burst=tear=0;nextBw=nextB=nextT=1e9;return __kare(cap,0,true)};
+/* Instagram gönderisi: 1080x1350, parazitsiz tek kare. i=0 tanıtım ekranı */
+window.__gonderi=(i,yari,cap)=>{const R=mk(1080,1350),q=R.getContext('2d');if(i){__cut(i,yari,1,9);t0=clock()-(yari?4:9)}on=!!i;bw=burst=tear=0;nextBw=nextB=nextT=1e9;frame();on=true;
+ q.fillStyle=ay.zemin;q.fillRect(0,0,1080,1350);ust(q,ay.ust[0],96,68);ust(q,ay.ust[1],172,68);tv(q,250,0);alt(q,cap,940,1126,42);return R.toDataURL('image/jpeg',.93)};

@@ -188,6 +188,11 @@ def cek(D, sec, genel, cik):
         pat = [v - 5 for v in g.evaluate('__log')]
         u = g.evaluate(f"__kapak({1 if genel else 2},{json.dumps(D['acilis']['yazi'] if genel else kon[0][1]['yazi'])})")
         (cik / 'kapak.jpg').write_bytes(base64.b64decode(u[0].split(',')[1]))
+        if genel:  # Instagram kaydırmalı gönderisi + tanıtım görseli
+            H = {h['slug']: h for h in D['haberler']}
+            kare = [(1, 0, D['acilis']['yazi'])] + [(n + 2, int(H[z]['tur'] in ('piyasa', 'hava')), H[z]['cumleler'][0]['yazi']) for n, z in enumerate(sec)] + [(len(sec) + 2, 0, 'Yorumlara yaz, sıradaki bültene alalım.')]
+            for n, q in enumerate(kare, 1): (cik / f'gonderi-{n}.jpg').write_bytes(base64.b64decode(g.evaluate('__gonderi(%d,%d,%s)' % (q[0], q[1], json.dumps(q[2]))).split(',')[1]))
+            (cik / 'tanitim.jpg').write_bytes(base64.b64decode(g.evaluate("__gonderi(0,0,'Bugünün haberleri, 1992 ekranında. Her sabah ve akşam.')").split(',')[1]))
         for q in bor: q.stdin.close(); q.wait()
         b.close()
     if hata: raise RuntimeError(hata[0])
