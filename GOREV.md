@@ -29,7 +29,10 @@ Bir baskı tek bir veri dosyasıdır: `veri/YYYY-AA-GG-sabah.json` ya da `-aksam
 | `derece`, `kar`, `gun` | Yalnız `hava`: altı kentin en yüksek sıcaklığı, kar beklenen iller, `BUGÜN` ya da `YARIN` |
 | `kaynak` | `[ad, adres]`. Yalnız gerçekten açılmış ya da arama sonucunda görülmüş adresler |
 | `reels`, `x_video`, `x_metin` | Reels açıklaması, X videosunun metni, 2 ayrı metin gönderisi (280 karakter) |
+| `gonderi_genel` | Instagram kaydırmalı gönderisinin açıklaması: giriş cümlesi, `genel` listesindeki haberler için `•` ile birer satır, soru, etiketler. Piyasa varsa "Yatırım tavsiyesi değildir." |
 | `reels_genel`, `x_video_genel`, `x_genel` | Aynısının genel bülten sürümü. `x_genel` 2-3 gönderi |
+
+Instagram açıklamaları (`reels`, `reels_genel`, `gonderi_genel`): en çok 5 etiket (Instagram sınırı). İkisi `#90lar #nostalji`, kalanı habere özel. "Yarın" ve "bugün" yerine tarih yaz (`1 Ocak'ta`), çünkü gönderi sonra paylaşılabilir. Kurmaca kanal notunu ekleme, üretici ekler.
 
 X metinleri: ilki bilgi veren kısa özet, ikincisi soru ya da merak uyandıran bir açı. Piyasa metinlerinde "Yatırım tavsiyesi değildir." Gerçek kanal adı, `@` ile hesap etiketleme, uydurma alıntı ve uydurma rakam yok.
 
@@ -41,3 +44,16 @@ python3 uret.py veri/<id>.json --denetle
 python3 uret.py veri/<id>.json      # yaklaşık 5-10 dakika
 python3 yayinla.py <id>
 ```
+
+## Buffer (Instagram taslakları)
+
+`uret.py` gönderi listesini `cikti/<id>/buffer.json` dosyasına yazar, `yayinla.py` medya adreslerini ekler. Sıra önem sırasıdır: genel Reels, kaydırmalı gönderi, haber Reels'leri. Hassas haber listeye girmez.
+
+Her kayıt için bütün `dosyalar` öğelerini `upload_asset` ile (`url`, `name`=`ad`) yükle, sonra `create_post` ile **taslak** oluştur:
+
+- `schedulingType: automatic`, `saveToDraft: true` (her çağrıda, istisnasız). `mode` ve `dueAt` verme.
+- `text`: `metin` alanı, değiştirmeden.
+- `metadata.instagram`: `type` = `tur`, `shouldShareToFeed: true`, `isAiGenerated: true`.
+- Video: `metadata.thumbnailOffset` = `kapak_ms`. Görsel: `metadata.altText` = `alt`, dosya sırasını koru.
+
+Taslaklar paylaşılmaz, kuyruğa alınmaz. Var olan gönderi ve taslaklar düzenlenmez, silinmez. Aylık istek sınırı 1000 olduğu için gereksiz okuma çağrısı yapma.

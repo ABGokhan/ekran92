@@ -32,4 +32,11 @@ with tempfile.TemporaryDirectory() as t:
         if r.returncode: sys.exit(f'medya {a[0]} hatası:\n{r.stderr[-1500:]}')
     g('init', '-q', '-b', dal); g('add', '-A'); g('commit', '-q', '-m', f'{D["tarih"]} {D["baski"]} medyası')
     g('push', '-q', '--force', f'https://github.com/{REPO}.git', f'{dal}:{dal}')
+    sha = subprocess.run(['git', 'rev-parse', 'HEAD'], cwd=t, text=True, capture_output=True).stdout.strip()
+# Buffer planına, bu baskının işlemesine sabitlenmiş adresleri yaz (dal adresi önbellekten eski dosyayı verebilir)
+B = C / 'buffer.json'; P = json.loads(B.read_text())
+for p in P:
+    for f in p['dosyalar']:
+        f['url'] = f'https://raw.githubusercontent.com/{REPO}/{sha}/{f["yol"]}'; f['ad'] = f"{i}-{p['ad']}-{Path(f['yol']).name}"
+B.write_text(json.dumps(P, ensure_ascii=False, indent=1)); print('buffer planı:', B)
 print(f'medya: https://github.com/{REPO}/tree/{dal}')

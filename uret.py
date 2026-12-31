@@ -35,7 +35,7 @@ def denetle(D):
     h = []
     def sart(k, m):
         if not k: h.append(m)
-    for a in 'id tarih gun baski yil acilis kapanis soru genel haberler x_genel reels_genel'.split(): sart(a in D, f'eksik alan: {a}')
+    for a in 'id tarih gun baski yil acilis kapanis soru genel haberler x_genel reels_genel gonderi_genel'.split(): sart(a in D, f'eksik alan: {a}')
     if h: return h
     sart(re.fullmatch(r'\d{4}-\d\d-\d\d-(sabah|aksam)', D['id']), 'id biçimi YYYY-AA-GG-sabah|aksam olmalı')
     sg = [x['slug'] for x in D['haberler']]
@@ -66,6 +66,8 @@ def denetle(D):
         sart(len(x['x_metin']) == 2, f'{n}: x_metin 2 adet')
         for m in x['x_metin'] + [x['x_video']]: sart(x_uzunluk(m) <= 280, f'{n}: X metni 280 üstü ({x_uzunluk(m)})')
     for m in D['x_genel'] + [D['x_video_genel']]: sart(x_uzunluk(m) <= 280, f'x_genel 280 üstü ({x_uzunluk(m)})')
+    for ad, m in [('reels_genel', D['reels_genel']), ('gonderi_genel', D['gonderi_genel'])] + [(x['slug'] + ' reels', x['reels']) for x in D['haberler'] if not x.get('hassas')]:
+        n = len(re.findall(r'#\w+', m)); sart(1 <= n <= 5, f'{ad}: 1-5 etiket olmalı, Instagram sınırı 5 ({n})'); sart(len(m) <= 1900, f'{ad}: açıklama çok uzun')
     return h
 
 def ustyazi(y):
@@ -210,6 +212,19 @@ def metin(baslik, reels, xv, xm, kay=(), video=True):
     if kay: o += ['## Kaynaklar\n', '\n'.join(f'- [{a}]({u})' for a, u in kay)]
     return '\n'.join(o) + '\n'
 
+def buffer_plani(D, cik):
+    """Instagram taslaklarının tam listesi. Adresleri yayinla.py ekler."""
+    H = {h['slug']: h for h in D['haberler']}; sira = {h['slug']: f"{i:02d}-{h['slug']}" for i, h in enumerate(D['haberler'], 1)}
+    P = [dict(ad='genel', tur='reel', metin=f"{D['reels_genel']}\n\n{NOT}", dosyalar=[dict(yol='genel/reels.mp4', kapak_ms=1500)])]
+    alt = [f"Eski televizyonda haber jeneriği, {D['tarih']}. {D['acilis']['yazi']}"] + [H[z]['cumleler'][0]['yazi'] for z in D['genel']] + [f"{D['kapanis']['baslik']}. {D['soru']}"]
+    P.append(dict(ad='kaydirmali', tur='post', metin=f"{D['gonderi_genel']}\n\n{NOT}", dosyalar=[dict(yol=f'genel/gonderi-{n}.jpg', alt=a) for n, a in enumerate(alt, 1)]))
+    for h in D['haberler']:
+        if h.get('hassas'): continue
+        k = zaman(D, [h['slug']], False)[0][2][0]  # ikinci yarının başladığı an
+        t = k + 1.2 if h['tur'] == 'hava' else min(4.7, k - .15)
+        P.append(dict(ad=h['slug'], tur='reel', metin=f"{h['reels']}\n\n{NOT}", dosyalar=[dict(yol=f"{sira[h['slug']]}/reels.mp4", kapak_ms=int(t * 1000))]))
+    (cik / 'buffer.json').write_text(json.dumps(P, ensure_ascii=False, indent=1))
+
 def main():
     a = argparse.ArgumentParser(); a.add_argument('veri'); a.add_argument('--denetle', action='store_true'); a.add_argument('--yalniz'); a = a.parse_args()
     D = json.loads(Path(a.veri).read_text()); h = denetle(D)
@@ -233,6 +248,7 @@ def main():
         if a.yalniz in (None, x['slug']):
             k.mkdir(parents=True, exist_ok=True); (k / 'metin.md').write_text(m)
             if not x.get('hassas'): isler.append((D, [x['slug']], False, str(k)))
+    buffer_plani(D, cik)
     if a.yalniz is None: (cik / 'metinler.md').write_text('\n---\n\n'.join(hep))
     with ProcessPoolExecutor(2) as h: [q.result() for q in [h.submit(cek, *i) for i in isler]]
     print('bitti:', cik)
