@@ -1,0 +1,399 @@
+{
+ "id": "2027-01-01-sabah",
+ "tarih": "1 Ocak 2027",
+ "gun": "Cuma",
+ "baski": "Sabah bülteni",
+ "yil": 2027,
+ "acilis": {
+  "yazi": "Sayın seyirciler, günaydın. Yeni yılın ilk bülteni."
+ },
+ "kapanis": {
+  "baslik": "GÜNAYDIN",
+  "yazi": "Haberler bu kadar. İyi yıllar, iyi günler."
+ },
+ "soru": "Hangi haberi 1992’den izleyelim?",
+ "genel": [
+  "kaan",
+  "yeni-yil-zamlari",
+  "bm",
+  "transfer",
+  "hava"
+ ],
+ "haberler": [
+  {
+   "tur": "haber",
+   "slug": "kaan",
+   "baslik": "KAAN İNİŞ TAKIMLARINI İLK KEZ KAPATTI",
+   "kabartma": "KAAN",
+   "renk": "mavi",
+   "gorsel": "ucak",
+   "panel": [
+    "KAAN YENİDEN HAVADA"
+   ],
+   "bant": [
+    "İNİŞ TAKIMLARI",
+    "İLK KEZ KAPANDI"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Milli Muharip Uçak KAAN’ın P1 prototipi yılın son gününde ikinci uçuşunu yaptı. İniş takımları ilk kez gövdeye toplandı.",
+     "oku": "Milli Muharip Uçak Kaan'ın pe bir prototipi yılın son gününde ikinci uçuşunu yaptı. İniş takımları ilk kez gövdeye toplandı."
+    },
+    {
+     "yazi": "Savunma Sanayii Başkanı Haluk Görgün’e göre uçak 34 dakika havada kaldı, 15 bin feet yüksekliğe çıktı.",
+     "oku": "Savunma Sanayii Başkanı Haluk Görgün'e göre uçak otuz dört dakika havada kaldı, on beş bin fit yüksekliğe çıktı."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "KAAN’ın P1 prototipi iniş takımlarını ilk kez kapattı.",
+     "oku": "Kaan'ın pe bir prototipi iniş takımlarını ilk kez kapattı."
+    },
+    {
+     "yazi": "Uçak 34 dakika havada kaldı.",
+     "oku": "Uçak otuz dört dakika havada kaldı."
+    }
+   ],
+   "kaynak": [
+    [
+     "En Son Dakika / AA",
+     "https://www.ensondakika.com.tr/kaan-ikinci-test-ucusunda-inis-takimlarini-kapatti/773708/"
+    ]
+   ],
+   "reels": "KAAN'ın P1 prototipi 31 Aralık'taki ikinci uçuşunda iniş takımlarını ilk kez kapattı.\n\nUçak meraklısı arkadaşını etiketle.\n\n#90lar #nostalji #kaan #havacılık",
+   "x_video": "KAAN'ın ikinci P1 uçuşu 1992'de haber olsaydı:",
+   "x_metin": [
+    "KAAN'ın P1 prototipi 31 Aralık'ta ikinci kez uçtu.\n\nSüre: 34 dakika\nİrtifa: 15.000 feet\nHız: 295 knot\n\nİniş takımları ilk kez gövdeye toplandı. (Haluk Görgün'ün açıklaması, AA)",
+    "KAAN'ın P1 prototipi ilk uçuşunda iniş takımlarını neden açık tuttu? Güvenlik için. Yedi gün sonraki ikinci uçuşta takımlar ilk kez kapandı."
+   ]
+  },
+  {
+   "tur": "haber",
+   "slug": "yeni-yil-zamlari",
+   "baslik": "YENİ YIL TARİFELERİ BAŞLADI",
+   "kabartma": "ZAM",
+   "renk": "kirmizi",
+   "gorsel": "banka",
+   "panel": [
+    "YENİ TARİFELER BAŞLADI"
+   ],
+   "bant": [
+    "VERGİ, HARÇ, CEZA",
+    "YENİ TUTARLAR"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Yeni yılla birlikte vergi, harç ve cezalarda zamlı tutarlar yürürlüğe girdi."
+    },
+    {
+     "yazi": "Resmî ilan ücretleri de arttı. Yüzde 40’ın üzerinde zam içeren yeni tarife bugün başladı.",
+     "oku": "Resmî ilan ücretleri de arttı. Yüzde kırkın üzerinde zam içeren yeni tarife bugün başladı."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Vergi, harç ve cezalarda zamlı tutarlar yürürlükte."
+    },
+    {
+     "yazi": "Resmî ilan ücretlerindeki artış yüzde 40’ın üzerinde.",
+     "oku": "Resmî ilan ücretlerindeki artış yüzde kırkın üzerinde."
+    }
+   ],
+   "kaynak": [
+    [
+     "Başka Gazete",
+     "https://www.baskagazete.com/haber/vergi-harc-ve-cezalarda-zam-orani-belli-oldu-2027-yeniden-degerleme-orani-yururluge-girdi-261306.html"
+    ],
+    [
+     "Evrensel",
+     "https://www.evrensel.net/haber/6013451/resmi-ilan-fiyatlarina-zam-yeni-duzenleme-1-ocak-ta-yururluge-girecek"
+    ],
+    [
+     "Türkgün",
+     "https://www.turkgun.com/ekonomi/resmi-ilan-ucretlerine-yuzde-40in-uzerinde-zam-yeni-tarife-2027de-yururluge-girecek/425143"
+    ]
+   ],
+   "reels": "Vergi, harç ve cezalarda yeni tutarlar 1 Ocak'ta başladı.\n\nYeni yılda ilk neyin fiyatına baktın?\n\n#90lar #nostalji #zam #ekonomi",
+   "x_video": "Yeni yıl zamları 1992'de haber olsaydı:",
+   "x_metin": [
+    "1 Ocak'la birlikte yeni tarifeler başladı:\n\n• Vergi, harç ve cezalarda zamlı tutarlar yürürlükte\n• Resmî ilan ücretlerinde artış yüzde 40'ın üzerinde",
+    "Takvim değişti, tarifeler de değişti: vergi, harç ve cezalarda 2027 tutarları geçerli. Yeni yılda ilk hangi zammı fark ettin?"
+   ]
+  },
+  {
+   "tur": "haber",
+   "slug": "bm",
+   "baslik": "BM’NİN BAŞINDA İLK KEZ BİR KADIN",
+   "kabartma": "BM",
+   "renk": "altin",
+   "gorsel": "dunya",
+   "panel": [
+    "BM’DE YENİ DÖNEM"
+   ],
+   "bant": [
+    "CATHERINE POLLARD",
+    "GEÇİCİ GENEL SEKRETER"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Birleşmiş Milletler yeni yıla geçici genel sekreterle girdi. António Guterres’in yerini Catherine Pollard aldı.",
+     "oku": "Birleşmiş Milletler yeni yıla geçici genel sekreterle girdi. Antonyo Guterreş'in yerini Ketrin Polard aldı."
+    },
+    {
+     "yazi": "Pollard, örgütün başına geçen ilk kadın. Görev süresi 59 gün olarak açıklandı.",
+     "oku": "Polard, örgütün başına geçen ilk kadın. Görev süresi elli dokuz gün olarak açıklandı."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Birleşmiş Milletler’in başına ilk kez bir kadın geçti."
+    },
+    {
+     "yazi": "Catherine Pollard’ın geçici görevi 59 gün sürecek.",
+     "oku": "Ketrin Polard'ın geçici görevi elli dokuz gün sürecek."
+    }
+   ],
+   "kaynak": [
+    [
+     "BM Tayland",
+     "https://thailand.un.org/en/328135-meet-uns-new-caretaker-secretary-general-catherine-pollard"
+    ],
+    [
+     "VOA",
+     "https://www.dailyvoa.com/world/catherine-pollard-appointed-first-woman-to-lead-the-united-nations"
+    ],
+    [
+     "Open",
+     "https://openthemagazine.com/world/catherine-pollard-named-the-uns-first-woman-chief-why-does-she-get-just-59-days"
+    ]
+   ],
+   "reels": "Catherine Pollard, 1 Ocak'ta Birleşmiş Milletler'in başına geçen ilk kadın oldu. Görevi geçici: 59 gün.\n\nBu haberi kiminle izlerdin?\n\n#90lar #nostalji #birleşmişmilletler #dünya",
+   "x_video": "BM'deki görev değişimi 1992'de haber olsaydı:",
+   "x_metin": [
+    "Catherine Pollard, 1 Ocak itibarıyla BM'nin geçici genel sekreteri. António Guterres'in yerini alan Pollard, örgütün başına geçen ilk kadın. Görev süresi 59 gün.",
+    "Birleşmiş Milletler 2027'ye kalıcı bir genel sekreter olmadan girdi. Geçici görevdeki Catherine Pollard'ın 59 günü var. Sence sıradaki isim kim olmalı?"
+   ]
+  },
+  {
+   "tur": "haber",
+   "slug": "ateskes",
+   "hassas": true,
+   "baslik": "UKRAYNA’DA 48 SAATLİK ATEŞKES",
+   "kabartma": "ATEŞKES",
+   "renk": "koyu",
+   "gorsel": "dunya",
+   "panel": [
+    "YENİ YIL ATEŞKESİ"
+   ],
+   "bant": [
+    "UKRAYNA",
+    "48 SAATLİK ATEŞKES"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Ukrayna yeni yıla 48 saatlik ateşkesle girdi.",
+     "oku": "Ukrayna yeni yıla kırk sekiz saatlik ateşkesle girdi."
+    },
+    {
+     "yazi": "Avustralya yayın kuruluşu ABC’nin haberine göre Ukrayna, ateşkes sırasında üç kişinin öldüğünü bildirdi.",
+     "oku": "Avustralya yayın kuruluşu a be ce'nin haberine göre Ukrayna, ateşkes sırasında üç kişinin öldüğünü bildirdi."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Ukrayna yeni yıla 48 saatlik ateşkesle girdi.",
+     "oku": "Ukrayna yeni yıla kırk sekiz saatlik ateşkesle girdi."
+    },
+    {
+     "yazi": "Ukrayna, ateşkes sırasında üç kişinin öldüğünü bildirdi."
+    }
+   ],
+   "kaynak": [
+    [
+     "ABC (Avustralya)",
+     "https://www.abc.net.au/news/2027-01-01/how-the-world-welcomed-2027/107548846"
+    ]
+   ],
+   "reels": "Ukrayna yeni yıla 48 saatlik ateşkesle girdi. #haber",
+   "x_video": "Ukrayna yeni yıla 48 saatlik ateşkesle girdi.",
+   "x_metin": [
+    "Ukrayna yeni yıla 48 saatlik ateşkesle girdi. Avustralya yayın kuruluşu ABC'nin haberine göre Ukrayna, ateşkes sırasında üç kişinin öldüğünü bildirdi.",
+    "Ukrayna'da yeni yıl için 48 saatlik ateşkes yürürlükte. ABC'ye konuşan bir Kiev sakini, yılbaşını hava alarmı ve patlama korkusu olmadan geçirmeyi umduğunu söyledi."
+   ]
+  },
+  {
+   "tur": "piyasa",
+   "slug": "borsa",
+   "baslik": "PİYASALAR BUGÜN TATİL",
+   "kabartma": "BORSA",
+   "renk": "yesil",
+   "panel": [
+    "PİYASALAR TATİLDE"
+   ],
+   "tablo": [
+    [
+     "BIST 100",
+     "11.762,39"
+    ],
+    [
+     "DOLAR",
+     "51,84"
+    ],
+    [
+     "EURO",
+     "54,87"
+    ],
+    [
+     "ONS ALTIN $",
+     "3.585"
+    ]
+   ],
+   "cumleler": [
+    {
+     "yazi": "Borsa İstanbul yılbaşı nedeniyle bugün kapalı. Ekrandaki rakamlar 31 Aralık akşamına ait.",
+     "oku": "Borsa İstanbul yılbaşı nedeniyle bugün kapalı. Ekrandaki rakamlar otuz bir Aralık akşamına ait."
+    },
+    {
+     "yazi": "Borsa yılı 11.762 puandan kapattı. Dolar 51 lira 84 kuruş, euro 54 lira 87 kuruş.",
+     "oku": "Borsa yılı on bir bin yedi yüz altmış iki puandan kapattı. Dolar elli bir lira seksen dört kuruş, euro elli dört lira seksen yedi kuruş."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Borsa 1 Ocak’ta tatil. Son kapanış 11.762 puan.",
+     "oku": "Borsa bir Ocak'ta tatil. Son kapanış on bir bin yedi yüz altmış iki puan."
+    },
+    {
+     "yazi": "Dolar 51,84, euro 54,87 lira.",
+     "oku": "Dolar elli bir lira seksen dört kuruş, euro elli dört lira seksen yedi kuruş."
+    }
+   ],
+   "kaynak": [
+    [
+     "Bloomberg HT",
+     "https://www.bloomberght.com/piyasa-ozeti-31-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799390"
+    ],
+    [
+     "Aposto",
+     "https://aposto.com/piyasalar/kapanis/2026-12-31"
+    ]
+   ],
+   "reels": "Borsa 1 Ocak'ta tatil. Tabloda 31 Aralık akşamının rakamları var.\n\nYatırım tavsiyesi değildir.\n\n#90lar #nostalji #borsa #dolar",
+   "x_video": "Piyasalar tatilde, tablo 1992 ekranında (31 Aralık rakamları). Yatırım tavsiyesi değildir.",
+   "x_metin": [
+    "Borsa 1 Ocak'ta kapalı. 31 Aralık akşamından kalan tablo:\n\nBIST 100: 11.762,39\nDolar: 51,84\nEuro: 54,87\nOns altın: 3.585 dolar\n\nYatırım tavsiyesi değildir.",
+    "Borsa İstanbul 2027'ye 11.762 puandan başlayacak. Yılın ilk işlem günü 4 Ocak Pazartesi. Yatırım tavsiyesi değildir."
+   ]
+  },
+  {
+   "tur": "spor",
+   "slug": "transfer",
+   "baslik": "TRANSFERDE İKİNCİ DÖNEM",
+   "kabartma": "TRANSFER",
+   "renk": "yesil",
+   "gorsel": "saha",
+   "panel": [
+    "TRANSFER BAŞLIYOR"
+   ],
+   "bant": [
+    "FUTBOLDA İKİNCİ",
+    "TRANSFER DÖNEMİ"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Futbolda ikinci transfer ve tescil dönemi başlıyor."
+    },
+    {
+     "yazi": "Spor basınına göre Beşiktaş ve Trabzonspor, Newcastle’lı Joe Willock’u istiyor. Kulüplerden resmî açıklama görülmedi.",
+     "oku": "Spor basınına göre Beşiktaş ve Trabzonspor, Nyukasıllı Co Vilok'u istiyor. Kulüplerden resmî açıklama görülmedi."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Futbolda ikinci transfer dönemi başlıyor."
+    },
+    {
+     "yazi": "Basına göre Beşiktaş ve Trabzonspor, Joe Willock’u istiyor.",
+     "oku": "Basına göre Beşiktaş ve Trabzonspor, Co Vilok'u istiyor."
+    }
+   ],
+   "kaynak": [
+    [
+     "En Son Dakika / AA",
+     "https://www.ensondakika.com.tr/gundem-ozeti-1-ocak-2027/773714/"
+    ],
+    [
+     "SuperHaber",
+     "https://www.superhaber.com/2027nin-ilk-transfer-calimi-besiktas-istanbula-getirdi-trabzonspor-araya-girdi-592551"
+    ]
+   ],
+   "reels": "İkinci transfer dönemi başlıyor. Joe Willock için iki kulübün adı geçiyor, resmî açıklama yok.\n\nTakımına tek transfer hakkın olsa kimi alırdın?\n\n#90lar #nostalji #transfer #beşiktaş #trabzonspor",
+   "x_video": "Transfer dönemi 1992'de açılsaydı:",
+   "x_metin": [
+    "Futbolda ikinci transfer ve tescil dönemi başlıyor. Spor basınına göre Beşiktaş ve Trabzonspor, Newcastle'lı orta saha Joe Willock'u istiyor. Resmî açıklama görülmedi.",
+    "Joe Willock'un Newcastle ile sözleşmesi Haziran 2027'de bitiyor. Basına göre hem Beşiktaş hem Trabzonspor peşinde. Sence hangisine daha çok lazım?"
+   ]
+  },
+  {
+   "tur": "hava",
+   "slug": "hava",
+   "baslik": "HAVA DURUMU",
+   "gun": "BUGÜN",
+   "derece": {
+    "İSTANBUL": 14,
+    "ANKARA": 9,
+    "İZMİR": 16,
+    "ANTALYA": 18,
+    "ADANA": 17,
+    "KONYA": 8
+   },
+   "kar": [
+    "VAN",
+    "HAKKARİ"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Bugün 24 ilde sis var. Ege kıyılarında sağanak, gece Van ve Hakkari çevrelerinde kar bekleniyor.",
+     "oku": "Bugün yirmi dört ilde sis var. Ege kıyılarında sağanak, gece Van ve Hakkari çevrelerinde kar bekleniyor."
+    },
+    {
+     "yazi": "İstanbul 14, Ankara 9, İzmir 16 derece. Yola çıkacaklar sise ve buzlanmaya dikkat etsin.",
+     "oku": "İstanbul on dört, Ankara dokuz, İzmir on altı derece. Yola çıkacaklar sise ve buzlanmaya dikkat etsin."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "1 Ocak’ta 24 ilde sis, Ege kıyılarında sağanak var.",
+     "oku": "Bir Ocak'ta yirmi dört ilde sis, Ege kıyılarında sağanak var."
+    },
+    {
+     "yazi": "İstanbul 14, Ankara 9, İzmir 16 derece.",
+     "oku": "İstanbul on dört, Ankara dokuz, İzmir on altı derece."
+    }
+   ],
+   "kaynak": [
+    [
+     "Sporx",
+     "https://www.sporx.com/1-ocak-2027-hava-durumu-yilin-ilk-gunu-hangi-illerde-yagmur-ve-kar-var-36-il-tahmini-SXHBQ1188827SXQ"
+    ],
+    [
+     "GZT",
+     "https://www.gzt.com/gundem/yilin-ilk-gununde-hava-durumu-1-ocak-2027-hava-nasil-oalcak-yagmur-ve-kar-var-mi-4295279"
+    ]
+   ],
+   "reels": "1 Ocak'ın havası: 24 ilde sis, Ege kıyılarında sağanak.\n\nSenin şehrinde hava nasıl?\n\n#90lar #nostalji #havadurumu #sis",
+   "x_video": "1 Ocak'ın hava durumu, 1992 haritasıyla:",
+   "x_metin": [
+    "1 Ocak'ta hava:\n\nİstanbul 14°\nAnkara 9°\nİzmir 16°, sağanak\nAntalya 18°\nAdana 17°\nKonya 8°\n\n24 ilde sis bekleniyor.",
+    "Yılbaşı dönüşü yola çıkacaklar dikkat: Bolu, Bursa, Eskişehir ve Bilecik'te sis bekleniyor. Yola öğlene doğru çıkmak daha rahat olabilir."
+   ]
+  }
+ ],
+ "reels_genel": "2027'nin ilk haberleri 1992'de yayınlansaydı?\n\nBu bülteni hatırlayan birini etiketle. Sıradaki haberi sen seç.\n\n#90lar #nostalji #retro #haber #2027",
+ "x_video_genel": "2027'nin ilk bülteni, 1992 ekranında:",
+ "x_genel": [
+  "2027'nin ilk sabahı, kısa özet:\n\n• KAAN'ın P1 prototipi iniş takımlarını ilk kez kapattı\n• Vergi, harç ve cezalarda yeni tutarlar başladı\n• BM'nin başına ilk kez bir kadın geçti\n• 24 ilde sis bekleniyor",
+  "2027'nin ilk haberlerinden hangisini 1992 bülteninde izlemek isterdin?"
+ ],
+ "gonderi_genel": "2027'nin ilk bülteni, 1992 ekranında. Kaydır:\n\n• KAAN'ın P1 prototipi iniş takımlarını ilk kez kapattı\n• Vergi, harç ve cezalarda yeni tutarlar 1 Ocak'ta başladı\n• Birleşmiş Milletler'in başına ilk kez bir kadın geçti\n• Futbolda ikinci transfer dönemi başlıyor\n• 1 Ocak'ta 24 ilde sis, Ege kıyılarında sağanak\n\nHangi haberi 1992'den izleyelim? Yorumlara yaz.\n\n#90lar #nostalji #retro #haber #2027"
+}
