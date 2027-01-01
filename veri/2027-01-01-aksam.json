@@ -1,0 +1,445 @@
+{
+ "id": "2027-01-01-aksam",
+ "tarih": "1 Ocak 2027",
+ "gun": "Cuma",
+ "baski": "Akşam bülteni",
+ "yil": 2027,
+ "acilis": {
+  "yazi": "Sayın seyirciler, iyi akşamlar. Yılın ilk gününden haberler."
+ },
+ "kapanis": {
+  "baslik": "İYİ AKŞAMLAR",
+  "yazi": "Haberler bu kadar. Hepinize iyi akşamlar."
+ },
+ "soru": "Hangi haberi 1992’den izleyelim?",
+ "genel": [
+  "ev-satisi",
+  "istanbul-fiyat",
+  "sigara-yasagi",
+  "richarlison",
+  "hava"
+ ],
+ "haberler": [
+  {
+   "tur": "haber",
+   "slug": "ev-satisi",
+   "baslik": "EV SATIŞINDA PARA HAVUZ HESAPTA",
+   "kabartma": "TAPU",
+   "renk": "mavi",
+   "gorsel": "konut",
+   "panel": [
+    "TAPUDA YENİ DÖNEM"
+   ],
+   "bant": [
+    "EV VE ARSA SATIŞI",
+    "GÜVENLİ ÖDEME ZORUNLU"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Ev ve arsa satışında Güvenli Ödeme Sistemi bugünden itibaren zorunlu."
+    },
+    {
+     "yazi": "Satış bedeli bir havuz hesapta bekliyor. Tapu devri tamamlanana kadar para orada tutuluyor."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Ev ve arsa satışında Güvenli Ödeme Sistemi zorunlu oldu."
+    },
+    {
+     "yazi": "Para, tapu devri bitene kadar havuz hesapta bekliyor."
+    }
+   ],
+   "kaynak": [
+    [
+     "Memurlar.net",
+     "https://www.memurlar.net/haber/1189145/ev-ve-arsa-satisinda-yeni-donem-guvenli-odeme-sistemi-nasil-isleyecek.html"
+    ]
+   ],
+   "reels": "Ev ve arsa satışında Güvenli Ödeme Sistemi 1 Ocak'ta zorunlu oldu. Para, tapu devri bitene kadar havuz hesapta bekliyor.\n\nEv bakan arkadaşını etiketle.\n\n#90lar #nostalji #emlak #tapu",
+   "x_video": "Tapudaki yeni ödeme sistemi 1992'de haber olsaydı:",
+   "x_metin": [
+    "Ev ve arsa satışında Güvenli Ödeme Sistemi 1 Ocak 2027 itibarıyla zorunlu.\n\nSatış bedeli havuz hesapta tutuluyor, tapu devri tamamlanana kadar orada bekliyor. (Memurlar.net)",
+    "Ev satarken önce tapu mu, önce para mı? 1 Ocak'tan beri para, devir bitene kadar havuz hesapta bekliyor. Sence bu sistem alıcıyı mı, satıcıyı mı daha çok rahatlatır?"
+   ]
+  },
+  {
+   "tur": "haber",
+   "slug": "istanbul-fiyat",
+   "baslik": "İSTANBUL’DA YILLIK ARTIŞ YÜZDE 32,98",
+   "kabartma": "FİYAT",
+   "renk": "kirmizi",
+   "gorsel": "pazar",
+   "panel": [
+    "İSTANBUL’DA FİYATLAR"
+   ],
+   "bant": [
+    "İTO ARALIK VERİSİ",
+    "YILLIK YÜZDE 32,98"
+   ],
+   "cumleler": [
+    {
+     "yazi": "İstanbul Ticaret Odası’na göre kentte perakende fiyatlar aralıkta yüzde 1,73 arttı. Yıllık artış yüzde 32,98 oldu.",
+     "oku": "İstanbul Ticaret Odası'na göre kentte perakende fiyatlar aralıkta yüzde bir virgül yetmiş üç arttı. Yıllık artış yüzde otuz iki virgül doksan sekiz oldu."
+    },
+    {
+     "yazi": "Türkiye geneli enflasyonu TÜİK pazartesi açıklayacak. Memur ve emeklinin ocak zammı da o gün netleşecek.",
+     "oku": "Türkiye geneli enflasyonu tüik pazartesi açıklayacak. Memur ve emeklinin ocak zammı da o gün netleşecek."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "İTO’ya göre İstanbul’da fiyatlar yılda yüzde 32,98 arttı.",
+     "oku": "İstanbul Ticaret Odası'na göre İstanbul'da fiyatlar yılda yüzde otuz iki virgül doksan sekiz arttı."
+    },
+    {
+     "yazi": "Türkiye enflasyonu 4 Ocak’ta açıklanacak.",
+     "oku": "Türkiye enflasyonu dört Ocak'ta açıklanacak."
+    }
+   ],
+   "kaynak": [
+    [
+     "Memurlar.net",
+     "https://www.memurlar.net/haber/1189146/to-ya-gore-fiyat-artislari.html"
+    ],
+    [
+     "Memurlar.net",
+     "https://www.memurlar.net/haber/1189137/memurun-gozu-aralik-ayi-enflasyonunda.html"
+    ]
+   ],
+   "reels": "İTO'ya göre İstanbul'da perakende fiyatlar aralıkta yüzde 1,73, yılda yüzde 32,98 arttı. TÜİK enflasyonu 4 Ocak'ta açıklanacak.\n\nPazar çantan geçen yıl kaça doluyordu?\n\n#90lar #nostalji #enflasyon #istanbul",
+   "x_video": "İstanbul'un aralık fiyatları 1992'de haber olsaydı:",
+   "x_metin": [
+    "İTO verisine göre İstanbul'da aralık:\n\nPerakende, aylık: %1,73\nPerakende, yıllık: %32,98\nToptan, aylık: %1,90\n\nTÜİK'in Türkiye enflasyonu 4 Ocak saat 10.00'da.",
+    "Memur ve emeklinin ocak zammı 4 Ocak'ta netleşiyor: TÜİK aralık enflasyonunu saat 10.00'da açıklayacak. İstanbul'da İTO'nun yıllık rakamı yüzde 32,98. Tahminin kaç?"
+   ]
+  },
+  {
+   "tur": "haber",
+   "slug": "sigara-yasagi",
+   "baslik": "BİRLEŞİK KRALLIK’TA KUŞAKLIK YASAK",
+   "kabartma": "YASAK",
+   "renk": "yesil",
+   "gorsel": "meclis",
+   "panel": [
+    "BİR KUŞAĞA TÜTÜN YOK"
+   ],
+   "bant": [
+    "BİRLEŞİK KRALLIK",
+    "TÜTÜNDE KUŞAK YASAĞI"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Birleşik Krallık’ta 1 Ocak 2009 ve sonrasında doğanlara tütün satışı bugünden itibaren yasak.",
+     "oku": "Birleşik Krallık'ta bir Ocak iki bin dokuz ve sonrasında doğanlara tütün satışı bugünden itibaren yasak."
+    },
+    {
+     "yazi": "Yasak bu kuşak için yaş ilerledikçe de sürecek. Kurala uymayan satıcıya 200 sterlin ceza var.",
+     "oku": "Yasak bu kuşak için yaş ilerledikçe de sürecek. Kurala uymayan satıcıya iki yüz sterlin ceza var."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Birleşik Krallık’ta 2009 ve sonrası doğanlara tütün satışı yasak.",
+     "oku": "Birleşik Krallık'ta iki bin dokuz ve sonrası doğanlara tütün satışı yasak."
+    },
+    {
+     "yazi": "Uymayan satıcıya 200 sterlin ceza var.",
+     "oku": "Uymayan satıcıya iki yüz sterlin ceza var."
+    }
+   ],
+   "kaynak": [
+    [
+     "TechPencil",
+     "https://thetechpencil.com/article/world-report-2027-01-01"
+    ]
+   ],
+   "reels": "Birleşik Krallık'ta 1 Ocak 2009 ve sonrasında doğanlara tütün satışı 1 Ocak 2027'de yasaklandı.\n\nSence böyle bir yasak işe yarar mı?\n\n#90lar #nostalji #dünya #ingiltere",
+   "x_video": "Birleşik Krallık'ın tütün yasağı 1992'de haber olsaydı:",
+   "x_metin": [
+    "Birleşik Krallık'ta 1 Ocak 2009 ve sonrasında doğanlara tütün satışı 1 Ocak 2027 itibarıyla yasak. İngiltere, İskoçya ve Galler'de kurala uymayan satıcıya 200 sterlin ceza uygulanacak.",
+    "31 Aralık 2008'de doğan alabiliyor, bir gün sonra doğan hiçbir zaman alamayacak. Birleşik Krallık'ın yeni tütün kuralı böyle işliyor. Sence bu yöntem başka ülkelerde de uygulanır mı?"
+   ]
+  },
+  {
+   "tur": "haber",
+   "slug": "galata",
+   "hassas": true,
+   "baslik": "GALATA KÖPRÜSÜ’NDE FİLİSTİN YÜRÜYÜŞÜ",
+   "kabartma": "GALATA",
+   "renk": "koyu",
+   "gorsel": "sehir",
+   "panel": [
+    "FİLİSTİN YÜRÜYÜŞÜ"
+   ],
+   "bant": [
+    "İSTANBUL",
+    "GALATA KÖPRÜSÜ"
+   ],
+   "cumleler": [
+    {
+     "yazi": "İstanbul’da yılın ilk sabahında Filistin’e destek yürüyüşü yapıldı. Camilerden çıkan gruplar Galata Köprüsü’nde buluştu."
+    },
+    {
+     "yazi": "Düzenleyen platform katılımı 670 bin kişi olarak duyurdu. Yürüyüşte bakanlar da yer aldı.",
+     "oku": "Düzenleyen platform katılımı altı yüz yetmiş bin kişi olarak duyurdu. Yürüyüşte bakanlar da yer aldı."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Galata Köprüsü’nde Filistin’e destek yürüyüşü yapıldı."
+    },
+    {
+     "yazi": "Platform katılımı 670 bin kişi olarak duyurdu.",
+     "oku": "Platform katılımı altı yüz yetmiş bin kişi olarak duyurdu."
+    }
+   ],
+   "kaynak": [
+    [
+     "Gazete Memur / AA",
+     "https://gazetememur.com/gundem/galata-koprusu-filistin-yuruyusune-670-bin-kisi-katildi,CkJYKBuIWEu5UgrRiKdcAQ"
+    ],
+    [
+     "Memurlar.net",
+     "https://www.memurlar.net/haber/1189117/filistin-e-destek-icin-galata-koprusu-nde-duzenlenen-eylem-basladi.html"
+    ]
+   ],
+   "reels": "1 Ocak sabahı Galata Köprüsü'nde Filistin'e destek yürüyüşü yapıldı. #haber",
+   "x_video": "1 Ocak sabahı Galata Köprüsü'nde Filistin'e destek yürüyüşü yapıldı.",
+   "x_metin": [
+    "İstanbul'da 1 Ocak sabahı Filistin'e destek yürüyüşü yapıldı. Camilerden çıkan gruplar Galata Köprüsü'nde buluştu. Düzenleyen platform katılımı 670 bin kişi olarak duyurdu. (AA)",
+    "Galata Köprüsü'ndeki yürüyüşte konuşan Adalet Bakanı Akın Gürlek, Uluslararası Ceza Mahkemesi'ndeki davaları takip ettiklerini söyledi. (AA)"
+   ]
+  },
+  {
+   "tur": "haber",
+   "slug": "esir-takasi",
+   "hassas": true,
+   "baslik": "RUSYA VE UKRAYNA 700 ESİRİ TAKAS ETTİ",
+   "kabartma": "TAKAS",
+   "renk": "koyu",
+   "gorsel": "dunya",
+   "panel": [
+    "ATEŞKESTE ESİR TAKASI"
+   ],
+   "bant": [
+    "RUSYA VE UKRAYNA",
+    "700 SAVAŞ ESİRİ"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Rusya ve Ukrayna, iki günlük yeni yıl ateşkesinde 700 savaş esirini takas etti.",
+     "oku": "Rusya ve Ukrayna, iki günlük yeni yıl ateşkesinde yedi yüz savaş esirini takas etti."
+    },
+    {
+     "yazi": "Taraflar birbirini ateşkesi ihlal etmekle suçluyor. Ukrayna’ya göre ateşkes sırasında altı sivil hayatını kaybetti."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Rusya ve Ukrayna 700 savaş esirini takas etti.",
+     "oku": "Rusya ve Ukrayna yedi yüz savaş esirini takas etti."
+    },
+    {
+     "yazi": "Taraflar birbirini ateşkesi ihlal etmekle suçluyor."
+    }
+   ],
+   "kaynak": [
+    [
+     "Euronews",
+     "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce"
+    ],
+    [
+     "ABC (Avustralya)",
+     "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+    ],
+    [
+     "TechPencil",
+     "https://thetechpencil.com/article/world-report-2027-01-01"
+    ]
+   ],
+   "reels": "Rusya ve Ukrayna yeni yıl ateşkesinde 700 savaş esirini takas etti. #haber",
+   "x_video": "Rusya ve Ukrayna yeni yıl ateşkesinde 700 savaş esirini takas etti.",
+   "x_metin": [
+    "Rusya ve Ukrayna, iki günlük yeni yıl ateşkesinde 700 savaş esirini takas etti. Taraflar birbirini ateşkesi ihlal etmekle suçluyor.",
+    "Ukrayna, yeni yıl ateşkesi sırasında altı sivilin öldüğünü, 15 kişinin yaralandığını bildirdi. Ukrayna 5.726, Rusya 4.007 ihlal saydığını açıkladı. Rakamlar bağımsız olarak doğrulanamadı."
+   ]
+  },
+  {
+   "tur": "piyasa",
+   "slug": "borsa",
+   "baslik": "PİYASALAR TATİLDE, GÖZLER PAZARTESİDE",
+   "kabartma": "BORSA",
+   "renk": "altin",
+   "panel": [
+    "BORSA 4 OCAK’TA AÇIK"
+   ],
+   "tablo": [
+    [
+     "BIST 100",
+     "11.762,39"
+    ],
+    [
+     "DOLAR",
+     "51,80"
+    ],
+    [
+     "EURO",
+     "54,68"
+    ],
+    [
+     "GRAM ALTIN",
+     "5.964"
+    ]
+   ],
+   "cumleler": [
+    {
+     "yazi": "Borsa İstanbul yılbaşı tatilindeydi. Son kapanış 31 Aralık’ta, 11.762 puan.",
+     "oku": "Borsa İstanbul yılbaşı tatilindeydi. Son kapanış otuz bir Aralık'ta, on bir bin yedi yüz altmış iki puan."
+    },
+    {
+     "yazi": "Akşam saatlerinde dolar 51 lira 80 kuruş, euro 54 lira 68 kuruş. Kapalıçarşı’da gram altın 5.964 lira.",
+     "oku": "Akşam saatlerinde dolar elli bir lira seksen kuruş, euro elli dört lira altmış sekiz kuruş. Kapalıçarşı'da gram altın beş bin dokuz yüz altmış dört lira."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Borsa 1 Ocak’ta tatildi. Son kapanış 11.762 puan.",
+     "oku": "Borsa bir Ocak'ta tatildi. Son kapanış on bir bin yedi yüz altmış iki puan."
+    },
+    {
+     "yazi": "Dolar 51,80, euro 54,68, gram altın 5.964 lira.",
+     "oku": "Dolar elli bir lira seksen kuruş, euro elli dört lira altmış sekiz kuruş, gram altın beş bin dokuz yüz altmış dört lira."
+    }
+   ],
+   "kaynak": [
+    [
+     "Bloomberg HT",
+     "https://www.bloomberght.com/piyasalarda-gunun-ozeti-1-ocak-2027-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3799426"
+    ],
+    [
+     "Memurlar.net",
+     "https://www.memurlar.net/haber/1189158/gram-altinda-13-yillik-yukselis-serisi-2026-da-bozuldu.html"
+    ]
+   ],
+   "reels": "Borsa 1 Ocak'ta tatildi, son kapanış 31 Aralık'tan. Döviz ve altın 1 Ocak akşamına ait.\n\nYatırım tavsiyesi değildir.\n\n#90lar #nostalji #borsa #altın",
+   "x_video": "1 Ocak akşamının piyasa tablosu, 1992 ekranında. Borsa rakamı 31 Aralık kapanışı. Yatırım tavsiyesi değildir.",
+   "x_metin": [
+    "1 Ocak akşamı tablo:\n\nBIST 100: 11.762,39 (31 Aralık kapanışı)\nDolar: 51,80\nEuro: 54,68\nGram altın (Kapalıçarşı): 5.964\n\nYatırım tavsiyesi değildir.",
+    "Gram altın 2026'yı 5.965 liradan kapattı ve 13 yıllık yükseliş serisi bitti. Ocak 2026'daki rekor 8.000 liranın üzerindeydi. (Memurlar.net) Yatırım tavsiyesi değildir."
+   ]
+  },
+  {
+   "tur": "spor",
+   "slug": "richarlison",
+   "baslik": "RICHARLISON TRABZON’DA",
+   "kabartma": "TRANSFER",
+   "renk": "mavi",
+   "gorsel": "saha",
+   "panel": [
+    "RICHARLISON TRABZON’DA"
+   ],
+   "bant": [
+    "TRABZONSPOR",
+    "TOTTENHAM’LA ANLAŞTI"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Trabzonspor, Brezilyalı golcü Richarlison için Tottenham’la anlaştığını KAP’a bildirdi. Oyuncu imza için Trabzon’a geldi.",
+     "oku": "Trabzonspor, Brezilyalı golcü Rişarlison için Totnım'la anlaştığını Kamuyu Aydınlatma Platformu'na bildirdi. Oyuncu imza için Trabzon'a geldi."
+    },
+    {
+     "yazi": "Bonservis bedeli 8 milyon euro. Sözleşme iki buçuk yıllık, bir yıl da uzatma seçeneği var.",
+     "oku": "Bonservis bedeli sekiz milyon euro. Sözleşme iki buçuk yıllık, bir yıl da uzatma seçeneği var."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Richarlison, Trabzonspor’a imza için Trabzon’da.",
+     "oku": "Rişarlison, Trabzonspor'a imza için Trabzon'da."
+    },
+    {
+     "yazi": "Tottenham’a ödenecek bedel 8 milyon euro.",
+     "oku": "Totnım'a ödenecek bedel sekiz milyon euro."
+    }
+   ],
+   "kaynak": [
+    [
+     "Memurlar.net / TRT Haber",
+     "https://www.memurlar.net/haber/1189161/trabzonspor-richarlison-a-kavustu.html"
+    ],
+    [
+     "Sporx",
+     "https://www.sporx.com/trabzonspor-richarlison-a-kavustu-SXHBQ1189560SXQ"
+    ]
+   ],
+   "reels": "Trabzonspor, Richarlison için Tottenham'la 8 milyon euroya anlaştı. Golcü 1 Ocak'ta Trabzon'a geldi.\n\nTrabzonsporlu arkadaşını etiketle.\n\n#90lar #nostalji #trabzonspor #richarlison",
+   "x_video": "Richarlison 1992'de Trabzon'a inseydi:",
+   "x_metin": [
+    "Trabzonspor, Richarlison için Tottenham'la anlaştığını KAP'a bildirdi.\n\nBonservis: 8 milyon euro, 12 taksit\nSözleşme: 2,5 + 1 yıl\nForma: 22\n\nOyuncu 1 Ocak'ta imza için Trabzon'a geldi.",
+    "Trabzonspor, Richarlison'un 8 milyon euroluk bonservisini 6 yılda 12 taksitle ödeyecek. Sence bu transfer şampiyonluk yarışını değiştirir mi?"
+   ]
+  },
+  {
+   "tur": "hava",
+   "slug": "hava",
+   "baslik": "HAVA DURUMU",
+   "gun": "YARIN",
+   "derece": {
+    "İSTANBUL": 17,
+    "ANKARA": 10,
+    "İZMİR": 17,
+    "ANTALYA": 16,
+    "ADANA": 14,
+    "KONYA": "–"
+   },
+   "kar": [],
+   "cumleler": [
+    {
+     "yazi": "Yarın İzmir’de gök gürültülü kuvvetli sağanak, Antalya’da sağanak bekleniyor. İstanbul ve Ankara’da yağış yok."
+    },
+    {
+     "yazi": "İstanbul 17, Ankara 10, İzmir 17 derece. İç ve doğu bölgelerde gece ve sabah buzlanma, don ve sise dikkat.",
+     "oku": "İstanbul on yedi, Ankara on, İzmir on yedi derece. İç ve doğu bölgelerde gece ve sabah buzlanma, don ve sise dikkat."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "2 Ocak’ta İzmir’de kuvvetli sağanak bekleniyor.",
+     "oku": "İki Ocak'ta İzmir'de kuvvetli sağanak bekleniyor."
+    },
+    {
+     "yazi": "İstanbul 17, Ankara 10, İzmir 17 derece.",
+     "oku": "İstanbul on yedi, Ankara on, İzmir on yedi derece."
+    }
+   ],
+   "kaynak": [
+    [
+     "Gazete Memur / AA",
+     "https://gazetememur.com/yasam/hafta-sonu-hava-durumu-2-3-ocak-2027-il-il-tahmin,b3xZ7QkOZUqXOZS1lg4ppg"
+    ],
+    [
+     "Güncel Antalya",
+     "https://guncelantalya.com/antalyada-2-ocak-hava-durumu-11-ilceye-saganak-geliyor"
+    ],
+    [
+     "Mynet",
+     "https://www.mynet.com/hava-durumu/adana-15-gunluk-hava-durumu"
+    ]
+   ],
+   "reels": "2 Ocak'ın havası: İzmir'de kuvvetli sağanak, İstanbul'da yağışsız ve 17 derece.\n\nSenin şehrinde hava nasıl?\n\n#90lar #nostalji #havadurumu #izmir",
+   "x_video": "2 Ocak'ın hava durumu, 1992 haritasıyla:",
+   "x_metin": [
+    "2 Ocak'ta hava:\n\nİstanbul 17°, yağışsız\nAnkara 10°, yağışsız\nİzmir 17°, kuvvetli sağanak\nAntalya 16°, sağanak\nAdana 14°, kapalı",
+    "Ocak başında İstanbul'da 17 derece. Aynı hafta sonu Erzurum'da gece eksi 12'ye iniyor. Sen hangisini seçerdin?"
+   ]
+  }
+ ],
+ "reels_genel": "1 Ocak 2027'nin haberleri 1992'de yayınlansaydı?\n\nBu bülteni hatırlayan birini etiketle. Sıradaki haberi sen seç.\n\n#90lar #nostalji #retro #haber #2027",
+ "x_video_genel": "1 Ocak 2027'nin akşam haberleri, 1992 ekranında:",
+ "x_genel": [
+  "1 Ocak akşamı, kısa özet:\n\n• Ev ve arsa satışında Güvenli Ödeme Sistemi zorunlu oldu\n• İstanbul'da fiyatlar yılda yüzde 32,98 arttı (İTO)\n• Richarlison, Trabzonspor'a imza için Trabzon'da\n• 2 Ocak'ta İzmir'de kuvvetli sağanak var",
+  "Yılın ilk akşam haberlerinden hangisini 1992 bülteninde izlemek isterdin?"
+ ],
+ "gonderi_genel": "1 Ocak 2027'nin akşam haberleri, 1992 ekranında. Kaydır:\n\n• Ev ve arsa satışında Güvenli Ödeme Sistemi zorunlu oldu\n• İTO'ya göre İstanbul'da fiyatlar yılda yüzde 32,98 arttı\n• Birleşik Krallık 2009 ve sonrası doğanlara tütün satışını yasakladı\n• Richarlison, Trabzonspor'a imza için Trabzon'da\n• 2 Ocak'ta İzmir'de kuvvetli sağanak bekleniyor\n\nHangi haberi 1992'den izleyelim? Yorumlara yaz.\n\n#90lar #nostalji #retro #haber #2027"
+}
