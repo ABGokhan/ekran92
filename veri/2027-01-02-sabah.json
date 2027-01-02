@@ -1,0 +1,446 @@
+{
+ "id": "2027-01-02-sabah",
+ "tarih": "2 Ocak 2027",
+ "gun": "Cumartesi",
+ "baski": "Sabah bülteni",
+ "yil": 2027,
+ "acilis": {
+  "yazi": "Sayın seyirciler, günaydın. Cumartesi sabahının haberleriyle karşınızdayız."
+ },
+ "kapanis": {
+  "baslik": "GÜNAYDIN",
+  "yazi": "Haberler bu kadar. Hepinize iyi bir hafta sonu dileriz."
+ },
+ "soru": "Hangi haberi 1992’den izleyelim?",
+ "genel": [
+  "gec-odeme",
+  "elektrik",
+  "botas",
+  "imza-toreni",
+  "hava"
+ ],
+ "haberler": [
+  {
+   "tur": "haber",
+   "slug": "iran-saldiri",
+   "hassas": true,
+   "baslik": "ABD VE İSRAİL İRAN’A SALDIRI BAŞLATTI",
+   "kabartma": "İRAN",
+   "renk": "koyu",
+   "gorsel": "dunya",
+   "panel": [
+    "İRAN’A SALDIRI"
+   ],
+   "bant": [
+    "ABD VE İSRAİL",
+    "İRAN’A ORTAK SALDIRI"
+   ],
+   "cumleler": [
+    {
+     "yazi": "ABD ve İsrail bu gece İran’a ortak saldırı başlattı. Meşhed ve Tahran dahil birçok kentte patlamalar oldu.",
+     "oku": "Amerika ve İsrail bu gece İran'a ortak saldırı başlattı. Meşhed ve Tahran dahil birçok kentte patlamalar oldu."
+    },
+    {
+     "yazi": "İran hükümeti ve basını can kaybı bildiriyor. İran yönetimindeki isimlerin durumuna ilişkin iddialar doğrulanmış değil."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "ABD ve İsrail, İran’a ortak saldırı başlattı.",
+     "oku": "Amerika ve İsrail, İran'a ortak saldırı başlattı."
+    },
+    {
+     "yazi": "İran can kaybı olduğunu bildiriyor."
+    }
+   ],
+   "kaynak": [
+    [
+     "Memurlar.net / AA",
+     "https://www.memurlar.net/haber/1189204/abd-ve-israil-iran-i-vurdu-orta-dogu-da-savas-yeniden-alevlendi.html"
+    ],
+    [
+     "Hürriyet",
+     "https://www.hurriyet.com.tr/dunya/live-abd-irana-yeniden-saldirabilir-turkiyeden-savasi-durdurma-atagi-43434749"
+    ]
+   ],
+   "reels": "ABD ve İsrail, 2 Ocak'ta İran'a ortak saldırı başlattı. #haber",
+   "x_video": "ABD ve İsrail, 2 Ocak'ta İran'a ortak saldırı başlattı.",
+   "x_metin": [
+    "ABD ve İsrail, 2 Ocak'ın ilk saatlerinde İran'a ortak saldırı başlattı. Meşhed ve Tahran dahil birçok kentte patlamalar oldu. ABD ordusu operasyonun sürdüğünü açıkladı. (AA, Hürriyet)",
+    "İran hükümeti Bender Abbas'ta 4 kişinin öldüğünü duyurdu. İran basını Tebriz ve Meşhed'de de can kaybı bildiriyor. Rakamlar ve üst düzey isimlere ilişkin iddialar bağımsız olarak doğrulanmadı. (2 Ocak sabahı itibarıyla, AA)"
+   ]
+  },
+  {
+   "tur": "haber",
+   "slug": "korfez",
+   "hassas": true,
+   "baslik": "İRAN’IN KARŞILIĞI KÖRFEZ’E UZANDI",
+   "kabartma": "KÖRFEZ",
+   "renk": "koyu",
+   "gorsel": "dunya",
+   "panel": [
+    "KÖRFEZ’DE FÜZE ALARMI"
+   ],
+   "bant": [
+    "KÖRFEZ ÜLKELERİ",
+    "HAVA SAVUNMASI DEVREDE"
+   ],
+   "cumleler": [
+    {
+     "yazi": "İran, İsrail’e ve bölgedeki ABD üslerine füze ve insansız hava araçlarıyla karşılık verdi.",
+     "oku": "İran, İsrail'e ve bölgedeki Amerikan üslerine füze ve insansız hava araçlarıyla karşılık verdi."
+    },
+    {
+     "yazi": "Kuveyt, Suudi Arabistan ve Ürdün gelen füzeleri engellediğini duyurdu. İsrail hava sahasını, Suriye güney hava koridorlarını kapattı."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "İran, saldırılara füze ve insansız hava araçlarıyla karşılık verdi."
+    },
+    {
+     "yazi": "İsrail hava sahasını ticari uçuşlara kapattı."
+    }
+   ],
+   "kaynak": [
+    [
+     "Endeks24",
+     "https://www.endeks24.com/iran-misilleme-korfez-kuveyt-hurmuz-brent-2-ocak-2027"
+    ],
+    [
+     "Hürriyet",
+     "https://www.hurriyet.com.tr/dunya/live-abd-irana-yeniden-saldirabilir-turkiyeden-savasi-durdurma-atagi-43434749"
+    ],
+    [
+     "Memurlar.net / AA",
+     "https://www.memurlar.net/haber/1189204/abd-ve-israil-iran-i-vurdu-orta-dogu-da-savas-yeniden-alevlendi.html"
+    ]
+   ],
+   "reels": "İran'ın karşılığı Körfez ülkelerine uzandı. #haber",
+   "x_video": "İran'ın karşılığı Körfez ülkelerine uzandı.",
+   "x_metin": [
+    "İran, İsrail'e ve bölgedeki ABD üslerine füze ve insansız hava araçlarıyla karşılık verdi. Kuveyt, Suudi Arabistan ve Ürdün gelen füzeleri engellediğini açıkladı. (Endeks24, Hürriyet)",
+    "Bölgeye uçacaklar için: İsrail hava sahasını ticari uçuşlara kapattı. Suriye güney hava koridorlarını 3 Ocak 02.30'a kadar kapattı, Şam Havalimanı'nda uçuşlar durdu. Yola çıkmadan havayolunuza danışın. (Hürriyet, AA)"
+   ]
+  },
+  {
+   "tur": "haber",
+   "slug": "gec-odeme",
+   "baslik": "GEÇ ÖDEMENİN FAİZİ YÜZDE 41",
+   "kabartma": "FAİZ",
+   "renk": "kirmizi",
+   "gorsel": "banka",
+   "panel": [
+    "GEÇ ÖDEYENE YÜZDE 41"
+   ],
+   "bant": [
+    "TİCARİ BORÇLAR",
+    "GECİKME FAİZİ YÜZDE 41"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Merkez Bankası, ticari alacaklarda geç ödeme faizini bu yıl için yüzde 41 olarak belirledi. Oran, sözleşmede faiz yazmıyorsa uygulanıyor.",
+     "oku": "Merkez Bankası, ticari alacaklarda geç ödeme faizini bu yıl için yüzde kırk bir olarak belirledi. Oran, sözleşmede faiz yazmıyorsa uygulanıyor."
+    },
+    {
+     "yazi": "Alacaklı, tahsilat masrafı için de en az 2.190 lira isteyebilecek. Karar bugünkü Resmî Gazete’de.",
+     "oku": "Alacaklı, tahsilat masrafı için de en az iki bin yüz doksan lira isteyebilecek. Karar bugünkü Resmî Gazete'de."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Ticari borcunu geç ödeyene yıllık yüzde 41 faiz uygulanacak.",
+     "oku": "Ticari borcunu geç ödeyene yıllık yüzde kırk bir faiz uygulanacak."
+    },
+    {
+     "yazi": "Alacaklı masraf için en az 2.190 lira isteyebilecek.",
+     "oku": "Alacaklı masraf için en az iki bin yüz doksan lira isteyebilecek."
+    }
+   ],
+   "kaynak": [
+    [
+     "Ekonomim",
+     "https://www.ekonomim.com/ekonomi/tcmb-ticari-islemlerde-gec-odeme-faizi-ve-giderim-tutarini-belirledi-haberi-941138"
+    ],
+    [
+     "CNBC-e",
+     "https://www.cnbce.com/haberler/ticari-borcunu-gec-odeyenler-dikkat-tcmb-duyurdu-temerrut-faizi-belli-oldu-h45297"
+    ]
+   ],
+   "reels": "Merkez Bankası, ticari işlemlerde 2027'nin geç ödeme faizini yüzde 41 olarak belirledi. Masraf için istenebilecek asgari tutar 2.190 lira.\n\nSürekli “yarın öderim” diyen arkadaşını etiketle.\n\n#90lar #nostalji #esnaf #ekonomi",
+   "x_video": "“Haftaya öderim” diyenlere gelen faiz 1992'de haber olsaydı:",
+   "x_metin": [
+    "Ticari mal ve hizmet alımında geç ödeme, 2027:\n\nYıllık gecikme faizi: %41\nAsgari masraf tutarı: 2.190 TL\n\nOran, sözleşmede faiz yazmıyorsa ya da ilgili hüküm geçersizse uygulanıyor. 1 Ocak'tan itibaren geçerli. (TCMB, Resmî Gazete)",
+    "Esnafın veresiye defteri kabarıksa: ticari alacağını geç alan, sözleşmede faiz yazmasa da yıllık yüzde 41 isteyebiliyor. Sence bu oran ödemeleri hızlandırır mı?"
+   ]
+  },
+  {
+   "tur": "haber",
+   "slug": "elektrik",
+   "baslik": "İSTANBUL’DA ELEKTRİK KESİNTİSİ",
+   "kabartma": "ELEKTRİK",
+   "renk": "altin",
+   "gorsel": "sehir",
+   "panel": [
+    "MUMLARI HAZIRLAYIN"
+   ],
+   "bant": [
+    "İSTANBUL",
+    "PLANLI ELEKTRİK KESİNTİSİ"
+   ],
+   "cumleler": [
+    {
+     "yazi": "İstanbul’un Avrupa yakasında bugün ve yarın planlı elektrik kesintileri var. Neden, bakım ve onarım."
+    },
+    {
+     "yazi": "Bugün listede Bağcılar, Bakırköy, Beyoğlu, Fatih ve Sarıyer de bulunuyor. Bazı yerlerde kesinti sekiz saati bulabilir."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "İstanbul’da 2 ve 3 Ocak’ta planlı elektrik kesintisi var.",
+     "oku": "İstanbul'da iki ve üç Ocak'ta planlı elektrik kesintisi var."
+    },
+    {
+     "yazi": "Bazı ilçelerde kesinti 8 saati bulabilir.",
+     "oku": "Bazı ilçelerde kesinti sekiz saati bulabilir."
+    }
+   ],
+   "kaynak": [
+    [
+     "Memurlar.net",
+     "https://www.memurlar.net/haber/1189212/istanbul-da-bugun-ve-yarin-8-ilcede-elektrik-kesintisi.html"
+    ]
+   ],
+   "reels": "İstanbul'un Avrupa yakasında 2 ve 3 Ocak'ta planlı elektrik kesintileri var. Mahalleni ve saatini BEDAŞ'tan kontrol et.\n\nElektrik gidince ilk kim “sigorta mı attı?” derdi? Etiketle.\n\n#90lar #nostalji #istanbul #elektrik",
+   "x_video": "İstanbul'daki elektrik kesintisi 1992'de haber olsaydı:",
+   "x_metin": [
+    "İstanbul'da planlı kesinti (BEDAŞ):\n\n2 Ocak: Avcılar, Bağcılar, Bakırköy, Başakşehir, Beyoğlu, Esenler, Eyüpsultan, Fatih, Küçükçekmece, Sarıyer, Silivri\n\n3 Ocak: Bahçelievler, Başakşehir, Bayrampaşa, Beylikdüzü, Çatalca, Esenyurt, Güngören, Silivri",
+    "Elektrik gidince mum ışığında oynanan oyunları hatırlayan var mı? İstanbul'un bazı ilçelerinde 2 ve 3 Ocak'ta planlı kesinti var. Siz ne oynardınız?"
+   ]
+  },
+  {
+   "tur": "haber",
+   "slug": "botas",
+   "baslik": "BOTAŞ 152 İŞÇİ ALACAK",
+   "kabartma": "İŞ İLANI",
+   "renk": "mavi",
+   "gorsel": "fabrika",
+   "panel": [
+    "152 DAİMİ İŞÇİ"
+   ],
+   "bant": [
+    "BOTAŞ’TA İŞ İLANI",
+    "BAŞVURU 4-8 OCAK"
+   ],
+   "cumleler": [
+    {
+     "yazi": "BOTAŞ 152 daimi işçi alacak.",
+     "oku": "Botaş yüz elli iki daimi işçi alacak."
+    },
+    {
+     "yazi": "Başvurular 4 Ocak Pazartesi başlıyor, 8 Ocak’ta bitiyor. Adres, İŞKUR’un internet sitesi.",
+     "oku": "Başvurular dört Ocak Pazartesi başlıyor, sekiz Ocak'ta bitiyor. Adres, İşkur'un internet sitesi."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "BOTAŞ 152 daimi işçi alacak.",
+     "oku": "Botaş yüz elli iki daimi işçi alacak."
+    },
+    {
+     "yazi": "Başvurular 4-8 Ocak’ta, İŞKUR’un internet sitesinden.",
+     "oku": "Başvurular dört sekiz Ocak arasında, İşkur'un internet sitesinden."
+    }
+   ],
+   "kaynak": [
+    [
+     "Memurlar.net",
+     "https://www.memurlar.net/haber/1189193/botas-152-daimi-isci-alacak-basvurular-4-ocak-ta.html"
+    ]
+   ],
+   "reels": "BOTAŞ 152 daimi işçi alacak. Başvurular 4-8 Ocak'ta İŞKUR'un internet sitesinden.\n\nİş arayan bir arkadaşını etiketle.\n\n#90lar #nostalji #işilanı #botaş",
+   "x_video": "BOTAŞ'ın iş ilanı 1992'de haber olsaydı:",
+   "x_metin": [
+    "BOTAŞ 152 daimi işçi alacak.\n\nBaşvuru: 4-8 Ocak 2027\nYer: İŞKUR'un internet sitesi\n\nŞartlar için ilan metnine bakın. (Memurlar.net)",
+    "1992'de iş ilanı gazeteden kesilir, kalemle daire içine alınırdı. BOTAŞ'ın 152 kişilik ilanına başvuru ise internetten, 4-8 Ocak arasında. Siz ilk işinizi nasıl buldunuz?"
+   ]
+  },
+  {
+   "tur": "piyasa",
+   "slug": "borsa",
+   "baslik": "PETROL YILI 90 DOLARIN ÜSTÜNDE KAPATTI",
+   "kabartma": "PETROL",
+   "renk": "altin",
+   "panel": [
+    "GÖZLER PAZARTESİDE"
+   ],
+   "tablo": [
+    [
+     "BIST 100",
+     "11.762,39"
+    ],
+    [
+     "DOLAR",
+     "51,80"
+    ],
+    [
+     "GRAM ALTIN",
+     "5.964"
+    ],
+    [
+     "BRENT ($)",
+     "90,33"
+    ]
+   ],
+   "cumleler": [
+    {
+     "yazi": "Piyasalar hafta sonu kapalı. Brent petrol yılı 90 dolar 33 sentten tamamladı. Yeni fiyat pazartesi görülecek.",
+     "oku": "Piyasalar hafta sonu kapalı. Brent petrol yılı doksan dolar otuz üç sentten tamamladı. Yeni fiyat pazartesi görülecek."
+    },
+    {
+     "yazi": "Borsa İstanbul’da son kapanış 31 Aralık’ta, 11.762 puan. Dün akşam dolar 51 lira 80 kuruş, gram altın 5.964 liraydı.",
+     "oku": "Borsa İstanbul'da son kapanış otuz bir Aralık'ta, on bir bin yedi yüz altmış iki puan. Dün akşam dolar elli bir lira seksen kuruş, gram altın beş bin dokuz yüz altmış dört liraydı."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Brent petrol yılı 90,33 dolardan kapattı. Yeni fiyat 4 Ocak’ta.",
+     "oku": "Brent petrol yılı doksan dolar otuz üç sentten kapattı. Yeni fiyat dört Ocak'ta."
+    },
+    {
+     "yazi": "Dolar 51,80, gram altın 5.964 lira. Borsada son kapanış 11.762.",
+     "oku": "Dolar elli bir lira seksen kuruş, gram altın beş bin dokuz yüz altmış dört lira. Borsada son kapanış on bir bin yedi yüz altmış iki."
+    }
+   ],
+   "kaynak": [
+    [
+     "Taşköprü Gazetesi (Bloomberg HT verisi)",
+     "https://www.taskoprugazetesi.com/bist-100-yila-nasil-basladi-dolar-ne-yapti/18433"
+    ],
+    [
+     "Endeks24",
+     "https://www.endeks24.com/iran-misilleme-korfez-kuveyt-hurmuz-brent-2-ocak-2027"
+    ]
+   ],
+   "reels": "Brent petrol 2026'yı 90,33 dolardan kapattı. Borsa rakamı 31 Aralık kapanışı, dolar ve altın 1 Ocak akşamına ait.\n\nYatırım tavsiyesi değildir.\n\n#90lar #nostalji #borsa #petrol",
+   "x_video": "Hafta sonunun piyasa tablosu, 1992 ekranında. Borsa ve petrol 31 Aralık kapanışı. Yatırım tavsiyesi değildir.",
+   "x_metin": [
+    "Hafta sonuna girerken tablo:\n\nBIST 100: 11.762,39 (31 Aralık)\nBrent: 90,33 dolar (31 Aralık)\nDolar: 51,80 (1 Ocak akşamı)\nGram altın: 5.964 (1 Ocak akşamı)\n\nYatırım tavsiyesi değildir.",
+    "Brent petrol 2026'yı 90,33 dolardan kapattı. Yıllık artış yüzde 48. (Endeks24) Piyasalar 4 Ocak'ta açılıyor. Sizce akaryakıtta pompa fiyatı nasıl başlar? Yatırım tavsiyesi değildir."
+   ]
+  },
+  {
+   "tur": "spor",
+   "slug": "imza-toreni",
+   "baslik": "RICHARLISON BUGÜN İMZA ATIYOR",
+   "kabartma": "İMZA",
+   "renk": "mavi",
+   "gorsel": "saha",
+   "panel": [
+    "RICHARLISON’A TÖREN"
+   ],
+   "bant": [
+    "TRABZONSPOR",
+    "İMZA TÖRENİ 16.00’DA"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Trabzonspor’un yeni golcüsü Richarlison için bugün imza töreni var. Tören saat 16.00’da, stadyumda.",
+     "oku": "Trabzonspor'un yeni golcüsü Rişarlison için bugün imza töreni var. Tören saat on altıda, stadyumda."
+    },
+    {
+     "yazi": "Basketbolda ise derbi günü. Fenerbahçe ile Galatasaray saat 15.30’da İstanbul’da karşılaşıyor.",
+     "oku": "Basketbolda ise derbi günü. Fenerbahçe ile Galatasaray saat on beş otuzda İstanbul'da karşılaşıyor."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Richarlison, 2 Ocak’ta stadyumdaki törenle Trabzonspor’a imza atıyor.",
+     "oku": "Rişarlison, iki Ocak'ta stadyumdaki törenle Trabzonspor'a imza atıyor."
+    },
+    {
+     "yazi": "Basketbolda Fenerbahçe-Galatasaray derbisi de aynı gün.",
+     "oku": "Basketbolda Fenerbahçe Galatasaray derbisi de aynı gün."
+    }
+   ],
+   "kaynak": [
+    [
+     "beIN SPORTS",
+     "https://beinsports.com.tr/haber/trabzonspor-richarlison-icin-imza-toreni-duzenleyecek"
+    ],
+    [
+     "Memurlar.net / AA",
+     "https://www.memurlar.net/haber/1189200/2-ocak-2027-den-onemli-gundem-basliklari.html"
+    ]
+   ],
+   "reels": "Trabzonspor'da Richarlison için imza töreni 2 Ocak saat 16.00'da, stadyumda.\n\nTörene gidecek Trabzonsporlu arkadaşını etiketle.\n\n#90lar #nostalji #trabzonspor #richarlison",
+   "x_video": "Richarlison'un imza töreni 1992'de haber olsaydı:",
+   "x_metin": [
+    "2 Ocak'ta spor:\n\n15.30 Fenerbahçe - Galatasaray (Basketbol Süper Ligi)\n16.00 Richarlison'un imza töreni, Trabzon\n19.00 Fenerbahçe - Beşiktaş (Sultanlar Ligi)",
+    "Trabzonspor, Richarlison'u 2 Ocak'ta stadyumda imza töreniyle tanıtıyor. Trabzon'un unutamadığınız yabancı golcüsü kim?"
+   ]
+  },
+  {
+   "tur": "hava",
+   "slug": "hava",
+   "baslik": "HAVA DURUMU",
+   "gun": "BUGÜN",
+   "derece": {
+    "İSTANBUL": 15,
+    "ANKARA": 9,
+    "İZMİR": 15,
+    "ANTALYA": 17,
+    "ADANA": 18,
+    "KONYA": 10
+   },
+   "kar": [],
+   "cumleler": [
+    {
+     "yazi": "İzmir, Aydın’ın batısı, Muğla kıyıları ve Edremit Körfezi’nde kuvvetli sağanak bekleniyor. Uyarı yarın sabaha kadar sürüyor."
+    },
+    {
+     "yazi": "İstanbul 15 derece, öğleden sonra hafif sağanak olabilir. Ankara 9, İzmir 15. İç ve doğu bölgelerde sis ve buzlanmaya dikkat.",
+     "oku": "İstanbul on beş derece, öğleden sonra hafif sağanak olabilir. Ankara dokuz, İzmir on beş. İç ve doğu bölgelerde sis ve buzlanmaya dikkat."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "2 Ocak’ta İzmir ve Ege kıyılarında kuvvetli sağanak bekleniyor.",
+     "oku": "İki Ocak'ta İzmir ve Ege kıyılarında kuvvetli sağanak bekleniyor."
+    },
+    {
+     "yazi": "İstanbul 15, Ankara 9, İzmir 15 derece.",
+     "oku": "İstanbul on beş, Ankara dokuz, İzmir on beş derece."
+    }
+   ],
+   "kaynak": [
+    [
+     "Cumhuriyet",
+     "https://www.cumhuriyet.com.tr/turkiye/meteoroloji-acikladi-2-ocak-2027-hava-durumu-raporu-bugun-hava-nasil-olacak-2569977"
+    ],
+    [
+     "Son Haberler",
+     "https://www.sonhaberler.com/hafta-sonu-hava-durumu-nasil-olacak-meteorolojiden-4-ile-kuvvetli-yagis-uyarisi-2-3-ocak-il-il-hava-tahmini-haber-914772"
+    ],
+    [
+     "Manisa Manşet",
+     "https://www.manisamansetgazetesi.com/genel/2-ocak-2027-hava-durumu-batida-saganak-doguda-eksi-18-derece-gorulecek/625704"
+    ]
+   ],
+   "reels": "2 Ocak'ın havası: İzmir ve Ege kıyılarında kuvvetli sağanak, İstanbul 15, Ankara 9 derece.\n\nŞemsiyesini hep unutan arkadaşını etiketle.\n\n#90lar #nostalji #havadurumu #izmir",
+   "x_video": "2 Ocak'ın hava durumu, 1992 haritasıyla:",
+   "x_metin": [
+    "2 Ocak'ta hava:\n\nİstanbul 15°, öğleden sonra hafif sağanak olabilir\nAnkara 9°\nİzmir 15°, kuvvetli sağanak\nAntalya 17°\nAdana 18°\nKonya 10°\n\nEge kıyılarındaki kuvvetli yağış uyarısı 3 Ocak 10.00'a kadar. (MGM)",
+    "2 Ocak'ta Antalya 17 derece, Kars ve Erzurum'da gece eksi 18. Aynı ülke, 35 derece fark. Sizin orada kaç?"
+   ]
+  }
+ ],
+ "reels_genel": "2 Ocak 2027'nin haberleri 1992'de yayınlansaydı?\n\nBu bülteni hatırlayan birini etiketle. Sıradaki haberi sen seç.\n\n#90lar #nostalji #retro #haber #2027",
+ "x_video_genel": "2 Ocak 2027'nin sabah haberleri, 1992 ekranında:",
+ "x_genel": [
+  "2 Ocak sabahı, günlük hayattan kısa kısa:\n\n• Ticari borçta gecikme faizi yüzde 41\n• İstanbul'un bazı ilçelerinde planlı elektrik kesintisi var\n• BOTAŞ 152 işçi alacak\n• Richarlison'un imza töreni 16.00'da\n• Ege kıyılarında kuvvetli sağanak bekleniyor",
+  "Cumartesi sabahı televizyonda önce haberler mi, çizgi film mi açılırdı?"
+ ],
+ "gonderi_genel": "2 Ocak 2027'nin sabah haberleri, 1992 ekranında. Kaydır:\n\n• Ticari borçta gecikme faizi yüzde 41 oldu\n• İstanbul'un Avrupa yakasında planlı elektrik kesintileri var\n• BOTAŞ 152 daimi işçi alacak\n• Richarlison'un Trabzonspor'a imza töreni 2 Ocak'ta\n• Ege kıyılarında kuvvetli sağanak bekleniyor\n\nHangi haberi 1992'den izleyelim? Yorumlara yaz.\n\n#90lar #nostalji #retro #haber #2027"
+}
