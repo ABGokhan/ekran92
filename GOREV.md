@@ -57,3 +57,7 @@ Her kayıt için bütün `dosyalar` öğelerini `upload_asset` ile (`url`, `name
 - Video: `metadata.thumbnailOffset` = `kapak_ms`. Görsel: `metadata.altText` = `alt`, dosya sırasını koru.
 
 Taslaklar paylaşılmaz, kuyruğa alınmaz. Var olan gönderi ve taslaklar düzenlenmez, silinmez. Aylık istek sınırı 1000 olduğu için gereksiz okuma çağrısı yapma.
+
+## Logo
+
+Kanalın logosu `logo/` klasöründedir: EKRAN yazısı ve içinde 92 yazan kırmızı işaret. `motor/` bunu sayfaya, videolara, kapaklara ve Instagram görsellerine kendisi çizer. Elle hazırlanan her görselde de bu dosyalar kullanılır, başka logo çizilmez. `paylasim.jpg` site linki paylaşıldığında görünen görseldir.
