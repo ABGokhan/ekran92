@@ -2,46 +2,102 @@
 <html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ekran 92 ana haber</title>
-<meta name="claude:search" content="Playable retro news bulletin in Turkish, styled like early 1990s private television. A tube TV shows black screens with geometric lettering, stone textured panels sliding in from the left, red caption bands, a letter by letter weather ident and a map, all with worn tape effects and synthesised sound. A teletext section below lists the stories of the edition with source links.">
+<meta name="claude:search" content="Playable retro news bulletin in Turkish, styled like early 1990s private television. A black plastic tube TV with a lace doily and rabbit ears plays the bulletin with worn tape effects and sound. Below it a numbered teletext service with its own remote control carries the stories with source links, markets, sport, a block weather map, a nineties glossary and world clocks on a grey page.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;700&family=VT323&display=swap">
 <style>
+:root{--k:#000;--w:#fff;--r:#ff3b30;--g:#00f000;--y:#ff0;--b:#0000e0;--m:#ff50ff;--c:#0ff}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;color-scheme:dark;background:#c8170d;color:#fff;font:500 17px/1.5 Jost,Futura,"Century Gothic",sans-serif;overflow-x:clip}
-button{font:700 16px Jost,sans-serif;min-height:48px;border:0;border-radius:6px;padding:0 14px;color:#fff;background:#3a3a44;box-shadow:inset 0 2px #666673,0 4px #0b0b10;cursor:pointer}
-button:active{transform:translateY(3px);box-shadow:inset 0 2px #666673,0 1px #0b0b10}
-button:focus-visible,a:focus-visible{outline:3px solid #ffe600;outline-offset:3px}
+body{margin:0;color-scheme:light;background:#b8b8b8;color:#000;font:500 17px/1.5 Jost,Futura,"Century Gothic",sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible{outline:3px solid #ffe600;outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 <style>
-.room{padding:20px 12px 34px;background:#c8170d}
-.tv{max-width:820px;margin:auto;background:linear-gradient(#34343d,#17171c);border-radius:22px;padding:16px 16px 18px;box-shadow:0 18px 40px #0008,inset 0 2px #5a5a66}
-.tube{position:relative;aspect-ratio:4/3;border-radius:22px/26px;overflow:hidden;background:#000;box-shadow:0 0 0 5px #08080b}
+.room{padding:10px 12px 30px;background:linear-gradient(#c6c6c6,#b8b8b8 70%)}
+.set{max-width:820px;margin:auto;container-type:inline-size;position:relative}
+.top{display:block;width:100%;height:auto;position:relative;z-index:2;margin-bottom:-6.4cqw;pointer-events:none}
+.tv{position:relative;background:linear-gradient(#3b3b3e,#29292b 9%,#1d1d1f 60%,#121213);border-radius:3.2cqw 3.2cqw 2.2cqw 2.2cqw;padding:7.4cqw 3.4cqw 2.6cqw;box-shadow:inset 0 .5cqw #5c5c61,inset .4cqw 0 #46464a,inset -.4cqw 0 #0c0c0d,inset 0 -.8cqw #070708,0 2.2cqw 3cqw -1cqw #0007}
+.front{display:grid;gap:2.4cqw}
+.spk{display:none;border-radius:1cqw;background:repeating-linear-gradient(#050506 0 5px,#39393c 5px 7px,#1b1b1d 7px 9px);box-shadow:inset 0 0 0 2px #0b0b0c,0 1px #4a4a4e}
+@container(min-width:640px){.front{grid-template-columns:8cqw 1fr 8cqw}.front .spk{display:block}}
+.well{padding:2.6cqw;border-radius:4.4cqw;background:linear-gradient(135deg,#060607,#232326 50%,#3a3a3e);box-shadow:inset 0 0 0 1px #000}
+.tube{position:relative;aspect-ratio:4/3;border-radius:50%/6%;overflow:hidden;background:#000;border-radius:5cqw/4cqw;box-shadow:0 0 0 .5cqw #000}
 .tube canvas{width:100%;height:100%;display:block}
-.tube::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(#0000 0 2px,#0003 2px 4px),radial-gradient(ellipse at center,#0000 62%,#000a 100%)}
-#cap{min-height:4.6em;margin:14px 4px 10px;font-size:17px;line-height:1.4}
-.ctl{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:10px}
-#play{background:#e8200f;box-shadow:inset 0 2px #ff8a75,0 4px #6b0a03}
-.ctl .w{grid-column:span 3;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tube::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(118deg,#ffffff1f 0,#ffffff0a 22%,#0000 23%),repeating-linear-gradient(#0000 0 2px,#0003 2px 4px),radial-gradient(ellipse at center,#0000 60%,#000b 100%)}
+.chin{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;margin:2.6cqw 0;min-height:34px}
+.chin .spk{display:block;height:26px}
+.plate{display:flex;align-items:center;gap:12px;color:#d9d9dc;font:700 17px/1 Jost,sans-serif;white-space:nowrap}
+.plate b{padding:5px 9px;border:1px solid #77777c;border-radius:2px;background:linear-gradient(#55555a,#2c2c2f)}
+#ch{min-width:2.1ch;text-align:right;font:30px/.9 VT323,monospace;color:#ff3a22;background:#220503;padding:2px 6px;border-radius:2px;box-shadow:inset 0 0 0 1px #000}
+#led{width:10px;height:10px;border-radius:50%;background:#e8200f;box-shadow:0 0 7px #ff3a22}#led.on{background:#35e04a;box-shadow:0 0 7px #35e04a}
+.ctl{display:grid;grid-template-columns:repeat(6,1fr);gap:7px;padding:9px;border-radius:5px;background:#0c0c0d;box-shadow:inset 0 2px 4px #000,0 1px #47474b}
+.ctl button{grid-column:span 2;min-height:46px;padding:2px 3px;color:#ececee;font:700 14px/1.15 Jost,sans-serif;border-radius:3px;background:linear-gradient(#57575c,#37373b 45%,#2a2a2d);box-shadow:inset 0 1px #85858b,inset 0 -2px #1a1a1c,0 3px #000}
+.ctl button:active{transform:translateY(3px);box-shadow:inset 0 2px 3px #0009}
+.ctl #play{background:linear-gradient(#e8402e,#b81a0c 50%,#8f1005);box-shadow:inset 0 1px #ff9a8a,inset 0 -2px #5d0802,0 3px #000;color:#fff}
+.ctl [aria-pressed]::before{content:"";display:inline-block;width:9px;height:9px;margin-right:5px;border-radius:1px;background:#4a1410}
+.ctl [aria-pressed=true]::before{background:#35e04a;box-shadow:0 0 5px #35e04a}
+.feet{display:flex;justify-content:space-between;padding:0 9cqw}.feet i{width:13cqw;height:1.6cqw;background:#0b0b0c;border-radius:0 0 1cqw 1cqw}
+#cap{max-width:820px;min-height:4.4em;margin:16px auto 0;padding:0 6px;font:700 18px/1.4 Jost,sans-serif;text-align:center;text-wrap:balance}
 </style>
 <main>
-<section class="room"><div class="tv">
-<div class="tube"><canvas id="c" width="768" height="576" role="img" aria-label="Ekran 92 ana haber bülteni yayını"></canvas></div>
+<h1 class="sr">Ekran 92 ana haber</h1>
+<section class="room" aria-label="Televizyon"><div class="set">
+<svg class="top" viewBox="0 0 820 178" aria-hidden="true">
+<defs><pattern id="dn" width="18" height="18" patternUnits="userSpaceOnUse"><path fill="#f4f0e4" d="M0 0h18v18H0z"/><circle cx="9" cy="9" r="5.4" fill="#77756d"/><path d="M9 2v14M2 9h14" stroke="#f4f0e4" stroke-width="2.4"/><circle cx="9" cy="9" r="2.4" fill="#f4f0e4"/><circle r="2" fill="#77756d"/><circle cx="18" r="2" fill="#77756d"/><circle cy="18" r="2" fill="#77756d"/><circle cx="18" cy="18" r="2" fill="#77756d"/></pattern></defs>
+<path d="M60 126 100 106H720l40 20z" fill="#55555a"/>
+<g stroke-linecap="round"><path d="M398 92 196 12M424 92 604 8" stroke="#55555a" stroke-width="6"/><path d="M398 91 196 11M424 91 604 7" stroke="#f2f2f2" stroke-width="2.4"/><path d="M398 92 300 53M424 92 512 51" stroke="#3a3a3e" stroke-width="8"/></g><circle cx="196" cy="12" r="6" fill="#2a2a2d"/><circle cx="604" cy="8" r="6" fill="#2a2a2d"/>
+<path d="M262 126 300 108H520l38 18z" fill="#e2ddcf"/>
+<path d="M352 114q0-34 59-34t59 34z" fill="#202022"/><path d="M366 102q8-16 40-17" stroke="#77777c" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M346 112h130v7H346z" fill="#0f0f10"/>
+<path d="M262 126H558L410 170z" fill="url(#dn)"/><path d="M262 127 410 170 558 127" fill="none" stroke="#fffdf4" stroke-width="10" stroke-linecap="round" stroke-dasharray="0 11.2"/><path d="M262 126H558" stroke="#fffdf4" stroke-width="3"/>
+</svg>
+<div class="tv"><div class="front"><i class="spk"></i>
+<div class="well"><div class="tube"><canvas id="c" width="768" height="576" role="img" aria-label="Ekran 92 ana haber bülteni yayını"></canvas></div></div><i class="spk"></i></div>
+<div class="chin"><i class="spk"></i><div class="plate"><b>EKRAN 92</b><span id="ch" aria-hidden="true">92</span><i id="led"></i></div><i class="spk"></i></div>
+<div class="ctl"><button id="play">Yayını başlat</button><button id="prev">Geri</button><button id="next">İleri</button><button id="voice" aria-pressed="true">Spiker: açık</button><button id="music" aria-pressed="true">Müzik: açık</button><button id="ttx">Teletekst</button></div></div>
+<div class="feet"><i></i><i></i></div></div>
 <p id="cap">Televizyonu açmak için Yayını başlat’a bas. Sesi aç: jenerik ve spiker var.</p>
-<div class="ctl"><button id="play">Yayını başlat</button><button id="prev">Geri</button><button id="next">İleri</button>
-<div class="w"><button id="voice" aria-pressed="true">Spiker sesi: açık</button><button id="music" aria-pressed="true">Müzik ve efekt: açık</button></div></div>
-</div></section>
+</section>
 <style>
-.tt{background:#000;font:22px/1.25 VT323,monospace;padding:26px 16px 50px}
-.tt>div{max-width:820px;margin:auto}
-.tt header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 20px}
-.tt h1{font:400 clamp(38px,9vw,60px)/1 VT323,monospace;margin:12px 0 18px;background:#0000d8;color:#ffff00;padding:8px 12px}
-.tt h2{font:400 28px/1.1 VT323,monospace;color:#0ff;margin:22px 0 4px}
-.tt p{margin:0;max-width:66ch}.tt a{color:#ffff00;display:inline-block;padding:6px 14px 6px 0}
-.tt footer{margin-top:30px;color:#0f0}
+.tt{padding:8px 12px 40px;scroll-margin-top:0}
+.tt>div{max-width:1060px;margin:auto;display:grid;gap:22px;justify-items:center}
+@media(min-width:900px){.tt>div{grid-template-columns:minmax(0,680px) 300px;gap:40px;justify-content:center;align-items:start}}
+.mon{width:100%;max-width:680px;padding:12px;border-radius:16px;background:linear-gradient(#3b3b3e,#1d1d1f);box-shadow:inset 0 2px #5c5c61,inset 0 -3px #070708,0 12px 18px -6px #0007}
+#tv{container-type:inline-size;background:#000;color:#fff;touch-action:pan-y;border-radius:10px;overflow:hidden;font-family:VT323,"Courier New",monospace;scroll-margin-top:12px}
+#in{font-size:5.9cqw;line-height:1.04;padding:.5em 1ch;min-height:24.5em;display:flex;flex-direction:column}
+#in button{text-align:left}
+#hd,.row{display:flex;justify-content:space-between;gap:1ch}
+#hd{white-space:pre}#hd b,#in h2,#in h3{font-weight:400}#ck{color:var(--y)}
+#pg{flex:1;padding:.4em 0}#pg svg{display:block;width:100%;height:auto}
+.mast{margin:0 -1ch .5em;padding:.4em 1ch}
+#in h3{margin:0 0 .5em;font-size:1.3em;line-height:1;color:var(--y)}
+#pg p{margin:0 0 .6em}#pg a{color:var(--c);display:inline-block;padding:.22em 1ch .22em 0}
+.row{width:100%;padding:.14em 0;min-height:1.3em}.row span:first-child{flex:1}.row i{font-style:normal;color:var(--w)}
+.hd{color:var(--m);margin:.5em 0 .1em!important}
+.W{color:var(--w)}.R{color:var(--r)}.G{color:var(--g)}.Y{color:var(--y)}.C{color:var(--c)}
+.big{font-size:1.25em}.map text{font:1.25px VT323,monospace;text-anchor:middle}
+#ft{display:grid;grid-template-columns:repeat(4,1fr);margin:.3em -1ch -.5em}
+#in #ft button{min-height:max(44px,1.6em);text-align:center;color:#000}
+#ft :nth-child(1){background:var(--r)}#ft :nth-child(2){background:var(--g)}#ft :nth-child(3){background:var(--y)}#ft :nth-child(4){background:var(--c)}
+#rc{width:min(100%,300px);padding:18px 20px 20px;border-radius:20px 20px 30px 30px;background:linear-gradient(90deg,#141415,#333337 12%,#29292c 85%,#0e0e0f);box-shadow:inset 0 2px #66666b,0 14px 16px -6px #0008;color:#f2f2f2;display:grid;gap:14px;font:700 16px/1.1 Jost,sans-serif}
+#rc::before{content:"";justify-self:center;width:56px;height:7px;margin-top:-18px;border-radius:0 0 7px 7px;background:#4a0d12}
+#rc div{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 14px}
+#rc button{min-height:46px;border-radius:9px;background:linear-gradient(#8b8b90,#5f5f64);color:#fff;box-shadow:inset 0 1px #b9b9be,0 3px #060607}
+#rc #ks button{font-size:21px;background:linear-gradient(#e4e2da,#b9b7ae);color:#111;box-shadow:inset 0 1px #fff,0 3px #060607}
+#rc button:active{transform:translateY(3px);box-shadow:inset 0 2px 3px #0008}
+#rc .kl{grid-template-columns:repeat(4,1fr);gap:12px}#rc .kl button{min-height:44px;border-radius:50%/40%;color:#000}#rc .kl :nth-child(1){background:#e0281c}#rc .kl :nth-child(2){background:#1fa53a}#rc .kl :nth-child(3){background:#f2d21b}#rc .kl :nth-child(4){background:#19b4d8}
+#rc p{margin:0;text-align:center;font-size:15px;color:#d9d9dc}
+.tt footer{grid-column:1/-1;max-width:70ch;font-size:16px;text-align:center}
 </style>
-<section class="tt"><div><header><span>P100 EKRAN 92</span><span>{{TARIH}} · {{BASKI}}</span></header>
-<h1>Teletekst haberler</h1><div id="list"></div>
-<footer>Ekran 92 kurmaca bir kanaldır, görüntüler çizim, spiker sesi yapaydır. Haberler gerçektir ve {{TARIH}} tarihinde yayımlanan kaynaklardan derlenmiştir.</footer></div></section>
+<section class="tt" aria-label="Teletekst"><div>
+<div class="mon"><div id="tv"><div id="in">
+<div id="hd"><b id="no">P100</b><b id="nm" class="G">Ekran 92</b><b id="dt"></b><b id="ck"></b></div>
+<div id="pg" aria-live="polite"></div><div id="ft"></div></div></div></div>
+<div id="rc" role="group" aria-label="Teletekst kumandası">
+<div><button id="pv">Önceki</button><button id="ix">Dizin</button><button id="nx">Sonraki</button></div>
+<div id="ks"></div><div class="kl" id="kl"></div>
+<p>Üç haneli sayfa numarasını tuşla ya da ekranı kaydır.</p></div>
+<footer>{{TARIH}} · {{BASKI}}. Ekran 92 kurmaca bir kanaldır, görüntüler çizim, spiker sesi yapaydır. Haberler gerçektir ve yayımlanan kaynaklardan derlenmiştir.</footer></div></section>
 </main>
 <script>/*VERI*/</script>
 <script>
@@ -53,7 +109,6 @@ const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const noise=mk(256,192);{const n=noise.getContext('2d'),d=n.createImageData(256,192);for(let i=0;i<d.data.length;i+=4){const v=Math.random()*255;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=255}n.putImageData(d,0,0)}
 /* D: bültenin verisi (veri/*.json). Metinler HTML'e kaçışlanarak girer. */
 const esc=q=>String(q).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),link=u=>/^https?:\/\//.test(u)?esc(u):'#';
-$('list').innerHTML=D.haberler.map(h=>`<h2>${esc(h.baslik)}</h2><p>${h.cumleler.map(c=>esc(c.yazi)).join(' ')}</p>${h.kaynak.map(k=>`<a href="${link(k[1])}">${esc(k[0])}</a>`).join('')}`).join('');
 /* ---- tuval ve yardımcılar ---- */
 const IW=1000,IH=750,TAU=Math.PI*2;
 const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),ease=t=>1-(1-cl(t))**3,rnd=(a=1,b=0)=>b+Math.random()*(a-b);
@@ -180,18 +235,18 @@ const speak=async(q,id)=>{$('cap').textContent=q;speaking=true;const i=LINES.ind
  try{const b=await load(i);if(id!==run)return;if(VO[i+1])load(i+1).catch(()=>{});const o=ac.createBufferSource();o.buffer=b;o.connect(vg);o.start();live.push(o)}catch(e){}
  await wait(est(q))};
 const cutTo=(h,sf)=>{ox.clearRect(0,0,W,H);ox.drawImage(buf,0,0);half=h;soft=sf;sw=clock();t0=sw+(sf?0:.5);if(!sf)slideSnd()};
-const go=async i=>{const id=++run;speaking=false;hush();audio();if(ac){for(const k in SES)mload(k).catch(()=>{});bed();fon(scenes[i].f||'')}cur=i;const s=scenes[i],start=clock();cutTo(0,i===0);$('cap').textContent='';
+const go=async i=>{const id=++run;speaking=false;hush();audio();if(ac){for(const k in SES)mload(k).catch(()=>{});bed();fon(scenes[i].f||'')}cur=i;$('ch').textContent=i+1;const s=scenes[i],start=clock();cutTo(0,i===0);$('cap').textContent='';
  fade(tune,tuneGain,1.1);tune=null;if(s.snd&&ac)setTimeout(()=>id===run&&playTune(s.snd,id),i?500:0);if(i)await wait(.6);
  const n=Math.ceil(s.say.length/2);
  for(let k=0;k<s.say.length;k++){if(id!==run)return;if(s.b&&k===n){dur=s.say.slice(n).reduce((a,q)=>a+est(q),0)+1;cutTo(1,s.soft);if(!s.soft)await wait(.5)}if(id!==run)return;await speak(s.say[k],id);if(id!==run)return;speaking=false;await wait(.15)}
  await wait(Math.max(.5,(s.min||0)-(clock()-start)));if(id!==run)return;
  if(i<scenes.length-1)go(i+1);else{stop();$('cap').textContent='Yayın bitti. Yeniden izlemek için Yayını başlat’a bas.';cur=0}};
-const stop=()=>{run++;fon('');fade(tune,tuneGain,.2);tune=null;on=false;speaking=false;hush();$('play').textContent='Yayını başlat'};
-const play=i=>{on=true;$('play').textContent='Durdur';go(i)};
+const stop=()=>{run++;fon('');fade(tune,tuneGain,.2);tune=null;on=false;speaking=false;hush();$('play').textContent='Yayını başlat';$('led').className='';$('ch').textContent='92'};
+const play=i=>{on=true;$('play').textContent='Durdur';$('led').className='on';go(i)};
 $('play').onclick=()=>{if(on){stop();$('cap').textContent='Yayın durdu. Kaldığı bölümden sürer.'}else play(cur)};
 $('next').onclick=()=>play(Math.min(cur+1,scenes.length-1));$('prev').onclick=()=>play(Math.max(cur-1,0));
-$('voice').onclick=e=>{voiceOn=!voiceOn;e.target.textContent='Spiker sesi: '+(voiceOn?'açık':'kapalı');e.target.setAttribute('aria-pressed',voiceOn);if(vg)vg.gain.value=voiceOn?1.5:0};
-$('music').onclick=e=>{musicOn=!musicOn;e.target.textContent='Müzik ve efekt: '+(musicOn?'açık':'kapalı');e.target.setAttribute('aria-pressed',musicOn);if(mg)mg.gain.value=musicOn?.8:0};
+$('voice').onclick=e=>{voiceOn=!voiceOn;e.target.textContent='Spiker: '+(voiceOn?'açık':'kapalı');e.target.setAttribute('aria-pressed',voiceOn);if(vg)vg.gain.value=voiceOn?1.5:0};
+$('music').onclick=e=>{musicOn=!musicOn;e.target.textContent='Müzik: '+(musicOn?'açık':'kapalı');e.target.setAttribute('aria-pressed',musicOn);if(mg)mg.gain.value=musicOn?.8:0};
 /* ---- eskimiş kaset ---- */
 const sm=mk(330,H),sx=sm.getContext('2d'),gl=mk(96,72),gx=gl.getContext('2d'),snow=mk(200,H/3);
 const reseed=()=>{const k=snow.getContext('2d'),d=k.createImageData(200,H/3);for(let y=0;y<H/3;y++){let v=0,n=0;for(let X=0;X<200;X++){if(n--<=0){v=Math.random()<.5?20:215;n=Math.random()*7}const i=(y*200+X)*4;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=255}}k.putImageData(d,0,0)};reseed();
@@ -224,6 +279,49 @@ const frame=()=>{const n=clock();x.setTransform(1,0,0,1,0,0);x.globalAlpha=1;x.f
  out.globalAlpha=1;out.globalCompositeOperation='source-over';requestAnimationFrame(frame)};
 Promise.race([document.fonts.load('700 40px Jost','HABERİŞĞ'),wait(2.5)]).catch(()=>{}).then(()=>{build();frame();});
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&on){stop();$('cap').textContent='Yayın durdu. Kaldığı bölümden sürer.'}});
+/* ---- teletekst: bütün sayfalar bültenin verisinden (D) çıkar ---- */
+{
+const GL={A:'010101111101101',B:'110101110101110',E:'111100110100111',F:'111100110100100',H:'101101111101101',K:'101101110101101',L:'100100100100111',N:'110101101101101',O:'111101101101111',P:'110101110100100',R:'110101110101101',S:'011100010001110',T:'111010010010010',V:'101101101101010',Y:'101101010010010',9:'111101111001111',2:'111001111100111',0:'111101101101111'};
+const mast=(w,ad,bg,fg)=>{let r='';[...w].forEach((ch,i)=>[...(GL[ch]||'')].forEach((b,j)=>{if(b==='1')r+=`<rect x="${i*4+j%3}" y="${j/3|0}" width=".94" height=".94"/>`}));return `<div class="mast" style="background:var(--${bg})"><svg viewBox="0 0 36 5" fill="var(--${fg})" aria-hidden="true">${r}</svg></div><h2 class="sr">${ad}</h2>`};
+const row=(t,p,c='W')=>`<button class="row ${c}" data-p="${p}"><span>${esc(t)}</span><i>${p}</i></button>`,val=(k,v)=>`<div class="row big"><span class="C">${esc(k)}</span><span class="Y">${esc(v)}</span></div>`;
+const src=h=>`<p>Kaynak: ${h.kaynak.map(k=>`<a href="${link(k[1])}">${esc(k[0])}</a>`).join(' ')}</p>`,txt=h=>`<h3>${esc(h.baslik)}</h3>`+h.cumleler.map(c=>`<p>${esc(c.yazi)}</p>`).join('');
+const sec=t=>D.haberler.filter(h=>h.tur===t),HB=sec('haber'),BR=sec('piyasa')[0],SP=sec('spor'),HV2=sec('hava')[0];
+/* blok Türkiye haritası */
+const inside=(a,b)=>{let c=false;for(let i=0,j=TR.length-1;i<TR.length;j=i++){const[p,q]=TR[i],[r,s]=TR[j];if((q>b)!==(s>b)&&a<(r-p)*(b-q)/(s-q)+p)c=!c}return c};
+const MX=a=>(a-25.4)*1.84,MY=b=>(42.4-b)*2.4;
+const harita=()=>{let r='';for(let y=0;y<17;y++)for(let X=0;X<36;X++)if(inside(25.4+(X+.5)/1.84,42.4-(y+.5)/2.4))r+=`<rect x="${X}" y="${y}" width="1.02" height="1.02"/>`;
+ return `<svg class="map" viewBox="0 -.4 36 17.4" role="img" aria-label="Türkiye haritasında en yüksek sıcaklıklar"><g fill="#00a000">${r}</g>${Object.entries(HV2.derece).filter(([n])=>YER[n]).map(([n,v])=>{const X=MX(YER[n][0]),y=MY(YER[n][1]);return `<rect x="${X-1.35}" y="${y-1.2}" width="2.7" height="2.1" fill="#0000e0"/><text x="${X}" y="${y+.62}" fill="#ff0" style="font-size:2.2px">${esc(v)}</text>`}).join('')}${(HV2.kar||[]).filter(n=>YER[n]).map(n=>`<text x="${MX(YER[n][0])}" y="${MY(YER[n][1])+1}" fill="#fff" style="font-size:2.6px">*</text>`).join('')}</svg>`};
+const SOZ=[['Jeton','Ankesörlü telefona atılan, paranın yerini tutan küçük metal.'],['Telefon kartı','Jetonun yerini alan, konuştukça kontörü biten kart.'],['Çevirmeli telefon','Numarası delikli kadran döndürülerek aranan telefon.'],['Telesekreter','Evde yokken arayanın sesini kasete kaydeden cihaz.'],['Çağrı cihazı','Belde taşınan, ekranında kısa mesaj ya da numara çıkan alet.'],['Walkman','Kulaklıkla kaset dinleten, cebe sığan çalar.'],['Kalemle sarmak','Bandı dışarı çıkan kaseti kurtarmanın bilinen yolu.'],['Karışık kaset','Sevilen şarkıların tek tek seçilip doldurulduğu kaset.'],['Videocu','Film kasetlerinin günlük kiralandığı dükkân.'],['Başa sarmak','Kiralık kaseti geri vermeden önce yapılan nezaket.'],['Karıncalanma','Yayın çekmeyince ekranı kaplayan siyah beyaz kar.'],['Anten çevirmek','Biri çatıda, biri pencerede: oldu mu, olmadı mı?'],['Dantel örtü','Televizyonun üstünü tozdan koruyan el emeği.'],['Teletekst','Haberin, skorun ve havanın sayfa numarasıyla okunduğu ekran.'],['Atari','Markası ne olursa olsun bütün oyun konsollarının ortak adı.'],['Disket','Birkaç belgeyi zor alan, kare plastik bellek.'],['Tasolar','Cips paketinden çıkan, yere vurularak ütülen pullar.'],['Leblebi tozu','Yerken konuşulmaması gereken çocukluk tatlısı.'],['Fotoğraf banyosu','36 pozun nasıl çıktığını öğrenmek için beklenen günler.'],['Ansiklopedi kuponu','Her gün gazeteden kesilip biriktirilen ödev kaynağı.']];
+const SAAT=[['İstanbul','Europe/Istanbul'],['Londra','Europe/London'],['Berlin','Europe/Berlin'],['Moskova','Europe/Moscow'],['New York','America/New_York'],['Los Angeles','America/Los_Angeles'],['Dubai','Asia/Dubai'],['Tokyo','Asia/Tokyo'],['Sidney','Australia/Sydney']];
+const PP={};
+PP[100]=()=>mast('EKRAN 92','Ekran 92 teletekst','b','y')+HB.slice(0,3).map((h,i)=>row(h.baslik,111+i,['W','Y','C'][i])).join('')+(BR?row(BR.tablo[0].join(' '),200,'G'):'')+'<p class="hd">İçindekiler</p>'+[['Haberler',110],BR&&['Piyasalar',200],SP.length&&['Spor',300],HV2&&['Hava durumu',400],['90’lar sözlüğü',500],['Dünya saatleri',600],['Künye',700]].filter(Boolean).map(a=>row(...a,'C')).join('');
+PP[110]=()=>mast('HABER','Haberler','r','w')+HB.map((h,i)=>row(h.baslik,111+i,i?'W':'Y')).join('')+`<p class="C" style="margin-top:.6em">{{TARIH}}<br>{{BASKI}}</p>`;
+HB.forEach((h,i)=>PP[111+i]=()=>mast('HABER','Haberler','r','w')+txt(h)+src(h)+(HB[i+1]?row('Sıradaki: '+HB[i+1].baslik,112+i,'G'):row('Haber listesi',110,'G')));
+if(BR)PP[200]=()=>mast('BORSA','Piyasalar','g','k')+BR.tablo.map(a=>val(a[0],a[1])).join('')+'<p></p>'+txt(BR)+src(BR)+'<p class="G">Yatırım tavsiyesi değildir.</p>';
+SP.forEach((h,i)=>PP[300+i]=()=>mast('SPOR','Spor','c','k')+txt(h)+src(h)+(SP[i+1]?row('Sıradaki: '+SP[i+1].baslik,301+i,'G'):''));
+if(HV2){PP[400]=()=>mast('HAVA','Hava durumu','b','c')+`<p class="Y">${HV2.gun==='YARIN'?'Yarın':'Bugün'}, en yüksek sıcaklıklar</p>`+harita()+(HV2.kar&&HV2.kar.length?'<p>* kar bekleniyor</p>':'<p></p>')+HV2.cumleler.map(c=>`<p>${esc(c.yazi)}</p>`).join('')+row('Kent kent sıcaklık',401,'G');
+ PP[401]=()=>mast('HAVA','Hava durumu','b','c')+`<p class="Y">${HV2.gun==='YARIN'?'Yarın':'Bugün'}, en yüksek sıcaklıklar</p>`+Object.entries(HV2.derece).map(([n,v])=>val(n,v+'°')).join('')+'<p></p>'+src(HV2)}
+PP[500]=()=>{const n=new Date(),d=Math.floor(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())/864e5);return mast('90LAR','90’lar sözlüğü','y','b')+[0,1,2,3].map(i=>SOZ[(d*4+i)%SOZ.length]).map(a=>`<p><span class="Y big">${a[0]}</span><br>${a[1]}</p>`).join('')+'<p class="C">Her gün dört yeni madde.</p>'};
+PP[600]=()=>mast('SAAT','Dünya saatleri','c','b')+SAAT.map(a=>val(a[0],new Date().toLocaleString('tr-TR',{timeZone:a[1],weekday:'short',hour:'2-digit',minute:'2-digit'}))).join('');
+PP[700]=()=>mast('EKRAN 92','Künye','b','y')+'<h3>Bugünün haberleri, 1992 ekranında</h3><p>Her sabah ve her akşam yeni bülten.</p><p>Ekran 92 kurmaca bir kanaldır. Görüntüler çizim, spiker sesi yapaydır.</p><p>Haberler gerçektir. Her sayfanın altında kaynağı yazar.</p><p>Instagram: <a href="https://instagram.com/ekran92tv">ekran92tv</a></p>';
+const KL=[['Haber',110],['Borsa',200],['Spor',300],['Hava',400]],SAY=Object.keys(PP).map(Number).sort((a,b)=>a-b);
+let pc=100,tus='',roll=0,bekle=0;
+const show=()=>{$('pg').innerHTML=PP[pc]?PP[pc]():`<p class="R">${esc(pc)} numaralı sayfa yayında değil.</p>`+row('Dizine dön',100,'Y');$('no').textContent='P'+pc;$('nm').textContent='Ekran 92'};
+const git=(p,ilk)=>{p=+p;clearInterval(roll);clearTimeout(bekle);tus='';const bit=()=>{pc=p;show();if(ilk)return;try{history.replaceState(null,'','#p'+p)}catch{}const t=$('tv').getBoundingClientRect().top;if(t<0||t>innerHeight*.6)$('tv').scrollIntoView({behavior:calm?'auto':'smooth'})};
+ if(ilk||calm||p===pc)return bit();let n=0;$('no').textContent='P'+p;roll=setInterval(()=>{if(++n>6){clearInterval(roll);bit()}else $('nm').textContent=String(p-p%100+Math.floor(Math.random()*100)).padEnd(8)},45)};
+const adim=d=>{const i=SAY.indexOf(pc);git(i<0?100:SAY[(i+d+SAY.length)%SAY.length])};
+const bas=n=>{if(!tus&&n==='0')return;clearInterval(roll);clearTimeout(bekle);tus+=n;$('no').textContent='P'+tus.padEnd(3,'-');if(tus.length===3)git(tus);else bekle=setTimeout(()=>{tus='';$('no').textContent='P'+pc},5000)};
+$('ks').innerHTML=[1,2,3,4,5,6,7,8,9].map(n=>`<button data-n="${n}">${n}</button>`).join('')+'<span></span><button data-n="0">0</button>';
+$('ft').innerHTML=KL.map(a=>`<button data-p="${a[1]}">${a[0]}</button>`).join('');$('kl').innerHTML=KL.map(a=>`<button data-p="${a[1]}" aria-label="${a[0]}"></button>`).join('');
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.p)git(b.dataset.p);else if(b.dataset.n)bas(b.dataset.n)});
+$('pv').onclick=()=>adim(-1);$('nx').onclick=()=>adim(1);$('ix').onclick=()=>git(100);$('ttx').onclick=()=>$('tv').scrollIntoView({behavior:calm?'auto':'smooth'});
+addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;if(/^\d$/.test(e.key))bas(e.key);else if(e.key==='ArrowRight')adim(1);else if(e.key==='ArrowLeft')adim(-1)});
+let tx=0,ty=0;$('tv').addEventListener('touchstart',e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
+$('tv').addEventListener('touchend',e=>{const t=e.changedTouches[0],d=t.clientX-tx;if(Math.abs(d)>60&&Math.abs(d)>2*Math.abs(t.clientY-ty))adim(d<0?1:-1)},{passive:true});
+const adres=ilk=>{const m=/^#p(\d{3})$/.exec(location.hash);if(ilk||m)git(m?m[1]:100,true);if(m)$('tv').scrollIntoView()};addEventListener('hashchange',()=>adres(false));
+let dk=-1;const saat=()=>{const n=new Date();$('dt').textContent=n.toLocaleDateString('tr-TR',{day:'2-digit',month:'short'});$('ck').textContent=n.toLocaleTimeString('tr-TR');if(pc===600&&n.getMinutes()!==dk)show();dk=n.getMinutes()};
+adres(true);saat();setInterval(saat,1000);
+}
 /*VIDEO*/
 }
 </script></body></html>
