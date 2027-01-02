@@ -1,0 +1,399 @@
+{
+ "id": "2027-01-02-aksam",
+ "tarih": "2 Ocak 2027",
+ "gun": "Cumartesi",
+ "baski": "Akşam bülteni",
+ "yil": 2027,
+ "acilis": {
+  "yazi": "Sayın seyirciler, iyi akşamlar. Cumartesi akşamının haberleriyle karşınızdayız."
+ },
+ "kapanis": {
+  "baslik": "İYİ AKŞAMLAR",
+  "yazi": "Haberler bu kadar. Hepinize iyi akşamlar."
+ },
+ "soru": "Hangi haberi 1992’den izleyelim?",
+ "genel": [
+  "motorin",
+  "emekli-zammi",
+  "borsa",
+  "richarlison-imza",
+  "hava"
+ ],
+ "haberler": [
+  {
+   "tur": "haber",
+   "slug": "iran-son-durum",
+   "hassas": true,
+   "baslik": "İRAN’DA CAN KAYBI ARTIYOR",
+   "kabartma": "İRAN",
+   "renk": "koyu",
+   "gorsel": "dunya",
+   "panel": [
+    "SALDIRILAR SÜRÜYOR"
+   ],
+   "bant": [
+    "İRAN’A SALDIRILAR",
+    "CAN KAYBI ARTIYOR"
+   ],
+   "cumleler": [
+    {
+     "yazi": "ABD ve İsrail’in İran’a saldırıları sürüyor. İran Sağlık Bakanlığı öğleden sonra 97 kişinin öldüğünü, 389 kişinin yaralandığını açıkladı.",
+     "oku": "Amerika ve İsrail'in İran'a saldırıları sürüyor. İran Sağlık Bakanlığı öğleden sonra doksan yedi kişinin öldüğünü, üç yüz seksen dokuz kişinin yaralandığını açıkladı."
+    },
+    {
+     "yazi": "Suudi Arabistan, Ras Tennura rafinerisinin İran saldırısına uğradığını duyurdu. Dubai’de düşen bir parça bir kişinin ölümüne yol açtı.",
+     "oku": "Suudi Arabistan, Ras Tannura rafinerisinin İran saldırısına uğradığını duyurdu. Dubay'da düşen bir parça bir kişinin ölümüne yol açtı."
+    },
+    {
+     "yazi": "Dışişleri Bakanı Hakan Fidan, İranlı mevkidaşıyla görüştü. Fidan, diplomasinin yeniden başlaması için Türkiye’nin desteğe hazır olduğunu söyledi."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "İran, saldırılarda 97 kişinin öldüğünü açıkladı.",
+     "oku": "İran, saldırılarda doksan yedi kişinin öldüğünü açıkladı."
+    },
+    {
+     "yazi": "Türkiye diplomasiye destek vermeye hazır olduğunu bildirdi."
+    }
+   ],
+   "kaynak": [
+    [
+     "CNBC-e",
+     "https://www.cnbce.com/dunya/canli-abd-ve-israilin-iran-saldirilarinda-son-durum-enerji-tesisleri-hedefte-h45304"
+    ]
+   ],
+   "reels": "İran Sağlık Bakanlığı, 2 Ocak'taki saldırılarda 97 kişinin öldüğünü açıkladı. #haber",
+   "x_video": "İran Sağlık Bakanlığı, 2 Ocak'taki saldırılarda 97 kişinin öldüğünü açıkladı.",
+   "x_metin": [
+    "İran Sağlık Bakanlığı, ABD ve İsrail'in saldırılarında 97 kişinin öldüğünü, 389 kişinin yaralandığını açıkladı. Veri 2 Ocak öğleden sonrasına ait, sayı değişebilir. (CNBC-e)",
+    "Dışişleri Bakanı Hakan Fidan, İran Dışişleri Bakanı Abbas Erakçi ile telefonda görüştü. Fidan, diplomatik sürecin yeniden başlaması için Türkiye'nin destek vermeye hazır olduğunu söyledi. (2 Ocak, CNBC-e)"
+   ]
+  },
+  {
+   "tur": "haber",
+   "slug": "turk-ucaklari",
+   "hassas": true,
+   "baslik": "12 TÜRK UÇAĞI BÖLGEDE YERDE",
+   "kabartma": "UÇUŞ",
+   "renk": "koyu",
+   "gorsel": "ucak",
+   "panel": [
+    "12 TÜRK UÇAĞI YERDE"
+   ],
+   "bant": [
+    "HAVA SAHALARI KAPALI",
+    "12 TÜRK UÇAĞI YERDE"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Hava sahalarının kapanması nedeniyle 12 Türk uçağı bölge ülkelerinde yerde bekliyor. Bilgiyi Ulaştırma Bakanı Abdulkadir Uraloğlu verdi.",
+     "oku": "Hava sahalarının kapanması nedeniyle on iki Türk uçağı bölge ülkelerinde yerde bekliyor. Bilgiyi Ulaştırma Bakanı Abdülkadir Uraloğlu verdi."
+    },
+    {
+     "yazi": "Uçakların yedisi Irak’ta, ikisi Suriye’de, ikisi Kuveyt’te, biri Birleşik Arap Emirlikleri’nde. İran, Irak ve İsrail hava sahaları kapalı."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Bölgede 12 Türk uçağı yerde bekliyor.",
+     "oku": "Bölgede on iki Türk uçağı yerde bekliyor."
+    },
+    {
+     "yazi": "İran, Irak ve İsrail hava sahaları kapalı."
+    }
+   ],
+   "kaynak": [
+    [
+     "Dünya / AA",
+     "https://www.dunya.com/gundem/irana-saldiri-sonrasi-12-turk-ucagi-yerde-kaldi-bakan-uraloglu-son-durumu-acikladi-haberi-852931"
+    ],
+    [
+     "CNBC-e",
+     "https://www.cnbce.com/dunya/canli-abd-ve-israilin-iran-saldirilarinda-son-durum-enerji-tesisleri-hedefte-h45304"
+    ]
+   ],
+   "reels": "Bölgede 12 Türk uçağı yerde bekliyor. #haber",
+   "x_video": "Bölgede 12 Türk uçağı yerde bekliyor.",
+   "x_metin": [
+    "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu: Bölgede 12 Türk uçağı yerde.\n\nIrak: 7\nSuriye: 2\nKuveyt: 2\nBAE: 1\n\n(2 Ocak, AA)",
+    "2 Ocak akşamı itibarıyla İran, Irak ve İsrail hava sahaları kapalı. Suriye'de Şam uçuşları gibi bazı istisnalar dışında hava sahası kapalı. Orta Doğu'ya uçacaklar yola çıkmadan havayoluna danışsın. (Ulaştırma Bakanlığı, AA)"
+   ]
+  },
+  {
+   "tur": "haber",
+   "slug": "motorin",
+   "baslik": "MOTORİNE SALI GÜNÜ ZAM BEKLENİYOR",
+   "kabartma": "MOTORİN",
+   "renk": "kirmizi",
+   "gorsel": "benzin",
+   "panel": [
+    "DEPOYU DOLDURAN KAZANIR"
+   ],
+   "bant": [
+    "MOTORİN",
+    "1,66 LİRA ZAM BEKLENİYOR"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Sektör kaynaklarına göre motorine salı günü 1 lira 66 kuruş zam bekleniyor. Resmî açıklama henüz yok.",
+     "oku": "Sektör kaynaklarına göre motorine salı günü bir lira altmış altı kuruş zam bekleniyor. Resmî açıklama henüz yok."
+    },
+    {
+     "yazi": "İstanbul Avrupa yakasında motorin bugün 84 lira 50 kuruş, benzin 77 lira 60 kuruş. Benzinde yeni bir değişiklik beklenmiyor.",
+     "oku": "İstanbul Avrupa yakasında motorin bugün seksen dört lira elli kuruş, benzin yetmiş yedi lira altmış kuruş. Benzinde yeni bir değişiklik beklenmiyor."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Sektör kaynakları 5 Ocak’ta motorine 1,66 lira zam bekliyor.",
+     "oku": "Sektör kaynakları beş Ocak'ta motorine bir lira altmış altı kuruş zam bekliyor."
+    },
+    {
+     "yazi": "İstanbul’da motorinin litresi 2 Ocak’ta 84,50 lira.",
+     "oku": "İstanbul'da motorinin litresi iki Ocak'ta seksen dört lira elli kuruş."
+    }
+   ],
+   "kaynak": [
+    [
+     "Sözcü",
+     "https://www.sozcu.com.tr/motorine-yeni-zam-icin-tarih-verildi-p395611"
+    ]
+   ],
+   "reels": "Sektör kaynaklarına göre 5 Ocak'ta motorine 1,66 lira zam bekleniyor. Resmî açıklama henüz yok. İstanbul Avrupa yakasında motorin 2 Ocak'ta 84,50 lira.\n\nDepoyu hep son anda dolduran arkadaşını etiketle.\n\n#90lar #nostalji #motorin #akaryakıt",
+   "x_video": "Motorine beklenen zam 1992'de haber olsaydı:",
+   "x_metin": [
+    "Motorine 5 Ocak'ta 1,66 lira zam bekleniyor. Bilgi sektör kaynaklarına ait, resmî açıklama yok. (Sözcü)\n\n2 Ocak'ta motorin:\nİstanbul Avrupa 84,50\nİstanbul Anadolu 84,30\nAnkara 85,60\nİzmir 85,80",
+    "Motorin 1 Ocak'ta 1,60 lira indi. Şimdi 5 Ocak için 1,66 lira zam bekleniyor. (Sözcü, sektör kaynakları) Zam haberi duyunca depo doldurmaya gidenlerden misiniz?"
+   ]
+  },
+  {
+   "tur": "haber",
+   "slug": "emekli-zammi",
+   "baslik": "EMEKLİ VE MEMUR ZAMMI İÇİN SON İKİ GÜN",
+   "kabartma": "ZAM",
+   "renk": "altin",
+   "gorsel": "kuyruk",
+   "panel": [
+    "GÖZLER PAZARTESİDE"
+   ],
+   "bant": [
+    "EMEKLİ VE MEMUR ZAMMI",
+    "PAZARTESİ SAAT 10.00"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Emekli ve memur zammı pazartesi netleşiyor. TÜİK aralık enflasyonunu saat 10.00’da açıklayacak.",
+     "oku": "Emekli ve memur zammı pazartesi netleşiyor. Tüik aralık enflasyonunu saat onda açıklayacak."
+    },
+    {
+     "yazi": "Ekonomistler aylık yüzde 0,75 bekliyor. Öyle çıkarsa SSK ve Bağ-Kur emeklisinin zammı yüzde 10,31 olacak.",
+     "oku": "Ekonomistler aylık yüzde sıfır virgül yetmiş beş bekliyor. Öyle çıkarsa Se Se Ka ve Bağkur emeklisinin zammı yüzde on virgül otuz bir olacak."
+    },
+    {
+     "yazi": "Aynı hesapla memur ve memur emeklisinin zammı yaklaşık yüzde 8,25. Bunlar tahmin, kesin oran değil.",
+     "oku": "Aynı hesapla memur ve memur emeklisinin zammı yaklaşık yüzde sekiz virgül yirmi beş. Bunlar tahmin, kesin oran değil."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Emekli ve memur zammı 4 Ocak saat 10.00’da netleşiyor.",
+     "oku": "Emekli ve memur zammı dört Ocak saat onda netleşiyor."
+    },
+    {
+     "yazi": "Tahmin SSK ve Bağ-Kur emeklisinde 10,31, memurda yüzde 8,25.",
+     "oku": "Tahmin Se Se Ka ve Bağkur emeklisinde yüzde on virgül otuz bir, memurda sekiz virgül yirmi beş."
+    }
+   ],
+   "kaynak": [
+    [
+     "Uzmanpara",
+     "https://uzmanpara.milliyet.com.tr/uzmanpara/milyonlarca-memur-ve-emekli-icin-geri-sayim-iste-beklentilere-gore-yeni-zam-orani-7837976"
+    ]
+   ],
+   "reels": "Emekli ve memur zammı, TÜİK'in 4 Ocak saat 10.00'da açıklayacağı aralık enflasyonuyla netleşecek. Ekonomistlerin beklentisine göre tahmin: SSK ve Bağ-Kur emeklisine yüzde 10,31, memura yaklaşık yüzde 8,25. Kesin oran değil.\n\nZammı bekleyen emekli bir yakınını etiketle.\n\n#90lar #nostalji #emekli #memur",
+   "x_video": "Emekli ve memur zammı bekleyişi 1992'de haber olsaydı:",
+   "x_metin": [
+    "Ocak zammında tahmin (aralık enflasyonu yüzde 0,75 gelirse):\n\nSSK ve Bağ-Kur emeklisi: yüzde 10,31\nMemur ve memur emeklisi: yaklaşık yüzde 8,25\n\nKesin oran 4 Ocak saat 10.00'da, TÜİK verisiyle belli olacak. (Uzmanpara, AA Finans anketi)",
+    "1992'de emekli maaşı için sabahın köründe banka kuyruğuna girilirdi. 2027'nin ocak zammı ise 4 Ocak saat 10.00'daki enflasyon verisiyle netleşecek. Sizce oran kaç çıkar?"
+   ]
+  },
+  {
+   "tur": "piyasa",
+   "slug": "borsa",
+   "baslik": "EURO 55 LİRANIN ÜSTÜNDE",
+   "kabartma": "PİYASA",
+   "renk": "yesil",
+   "panel": [
+    "PİYASALAR HAFTA SONU",
+    "KAPALI"
+   ],
+   "tablo": [
+    [
+     "BIST 100",
+     "11.762,39"
+    ],
+    [
+     "DOLAR",
+     "51,84"
+    ],
+    [
+     "EURO",
+     "55,30"
+    ],
+    [
+     "GRAM ALTIN",
+     "5.964"
+    ]
+   ],
+   "cumleler": [
+    {
+     "yazi": "Piyasalar hafta sonu kapalı. Borsa İstanbul’da son kapanış 31 Aralık’ta, 11.762 puan.",
+     "oku": "Piyasalar hafta sonu kapalı. Borsa İstanbul'da son kapanış otuz bir Aralık'ta, on bir bin yedi yüz altmış iki puan."
+    },
+    {
+     "yazi": "Serbest piyasada bu sabah euro 55 lira 30 kuruş, dolar 51 lira 84 kuruştu. Gram altın 5.964 lira.",
+     "oku": "Serbest piyasada bu sabah avro elli beş lira otuz kuruş, dolar elli bir lira seksen dört kuruştu. Gram altın beş bin dokuz yüz altmış dört lira."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "2 Ocak sabahı euro 55,30, dolar 51,84 lira.",
+     "oku": "İki Ocak sabahı avro elli beş lira otuz kuruş, dolar elli bir lira seksen dört kuruş."
+    },
+    {
+     "yazi": "Gram altın 5.964 lira. Borsada son kapanış 11.762 puan.",
+     "oku": "Gram altın beş bin dokuz yüz altmış dört lira. Borsada son kapanış on bir bin yedi yüz altmış iki puan."
+    }
+   ],
+   "kaynak": [
+    [
+     "Yeni Alanya",
+     "https://www.yenialanya.com/dolar-ve-euro-bugun-kac-tl-2-ocak-2027-altin-ve-doviz-kurlari"
+    ],
+    [
+     "Uzmanpara",
+     "https://uzmanpara.milliyet.com.tr/uzmanpara/gram-ceyrek-altin-fiyatlari-2-ocak-2027-hafta-sonu-canli-altin-fiyatlari-bugun-ne-kadar-kapalicarsida-ceyrek-gram-fiyati-kac-tl-7837980"
+    ]
+   ],
+   "reels": "2 Ocak sabahı serbest piyasada euro 55,30, dolar 51,84, gram altın 5.964 lira. Borsa rakamı 31 Aralık kapanışı.\n\nYatırım tavsiyesi değildir.\n\n#90lar #nostalji #borsa #altın",
+   "x_video": "Hafta sonu piyasa tablosu, 1992 ekranında. Borsa 31 Aralık kapanışı. Yatırım tavsiyesi değildir.",
+   "x_metin": [
+    "Hafta sonu piyasa tablosu:\n\nBIST 100: 11.762,39 (31 Aralık kapanışı)\nDolar: 51,84\nEuro: 55,30\nGram altın: 5.964\n\nKur ve altın 2 Ocak sabahı, serbest piyasa satış. Yatırım tavsiyesi değildir.",
+    "Borsa İstanbul 2027'nin ilk işlemini 4 Ocak'ta yapacak. Aynı sabah 10.00'da aralık enflasyonu da açıklanıyor. Sizce yılın ilk günü yeşil mi, kırmızı mı kapanır? Yatırım tavsiyesi değildir."
+   ]
+  },
+  {
+   "tur": "spor",
+   "slug": "richarlison-imza",
+   "baslik": "RICHARLISON İMZAYI ATTI",
+   "kabartma": "RICHARLISON",
+   "renk": "mavi",
+   "gorsel": "saha",
+   "panel": [
+    "ARTIK TRABZONSPORLU"
+   ],
+   "bant": [
+    "RICHARLISON",
+    "TRABZONSPOR’A İMZA ATTI"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Trabzonspor’da Richarlison dönemi resmen başladı. Brezilyalı golcü stadyumdaki törenle sözleşmeyi imzaladı.",
+     "oku": "Trabzonspor'da Rişarlison dönemi resmen başladı. Brezilyalı golcü stadyumdaki törenle sözleşmeyi imzaladı."
+    },
+    {
+     "yazi": "Richarlison, 5 Ocak’taki Fenerbahçe maçına hazır olduğunu söyledi.",
+     "oku": "Rişarlison, beş Ocak'taki Fenerbahçe maçına hazır olduğunu söyledi."
+    },
+    {
+     "yazi": "Basketbol derbisini ise Fenerbahçe kazandı. Sarı lacivertliler Galatasaray’ı 93-80 yendi.",
+     "oku": "Basketbol derbisini ise Fenerbahçe kazandı. Sarı lacivertliler Galatasaray'ı doksan üç seksen yendi."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "Richarlison, 2 Ocak’ta Trabzonspor’a imza attı.",
+     "oku": "Rişarlison, iki Ocak'ta Trabzonspor'a imza attı."
+    },
+    {
+     "yazi": "Golcü, 5 Ocak’taki Fenerbahçe maçına hazır olduğunu söyledi.",
+     "oku": "Golcü, beş Ocak'taki Fenerbahçe maçına hazır olduğunu söyledi."
+    }
+   ],
+   "kaynak": [
+    [
+     "AA",
+     "https://www.aa.com.tr/tr/spor/trabzonspor-richarlison-ile-sozlesme-imzaladi/4180428"
+    ],
+    [
+     "Fotospor",
+     "https://fotospor.com.tr/basketbol/fenerbahce-tarfin-galatasaray-mct-technic93-80-mac-sonucu-720748"
+    ]
+   ],
+   "reels": "Richarlison, 2 Ocak'ta stadyumdaki törenle Trabzonspor'a imza attı. Golcü, 5 Ocak'taki Fenerbahçe maçına hazır olduğunu söyledi.\n\nBu maçı birlikte izleyeceğin arkadaşını etiketle.\n\n#90lar #nostalji #trabzonspor #richarlison",
+   "x_video": "Richarlison'un Trabzonspor'a imzası 1992'de haber olsaydı:",
+   "x_metin": [
+    "2 Ocak'ta spor:\n\n• Richarlison stadyumdaki törenle Trabzonspor'a imza attı (AA)\n• Basketbolda derbi: Fenerbahçe 93-80 Galatasaray (Fotospor)",
+    "Richarlison imzayı attı, 5 Ocak'taki Fenerbahçe maçına hazır olduğunu söyledi. (AA) Sizce ilk maçında gol atar mı?"
+   ]
+  },
+  {
+   "tur": "hava",
+   "slug": "hava",
+   "baslik": "HAVA DURUMU",
+   "gun": "YARIN",
+   "derece": {
+    "İSTANBUL": 15,
+    "ANKARA": 10,
+    "İZMİR": 17,
+    "ANTALYA": 18,
+    "ADANA": 18
+   },
+   "kar": [],
+   "cumleler": [
+    {
+     "yazi": "Yarın Ege kıyılarında kuvvetli yağış uyarısı saat 10.00’a kadar sürüyor. Kuzey Ege’de fırtına, iç bölgelerde sis ve buzlanma bekleniyor.",
+     "oku": "Yarın Ege kıyılarında kuvvetli yağış uyarısı saat ona kadar sürüyor. Kuzey Ege'de fırtına, iç bölgelerde sis ve buzlanma bekleniyor."
+    },
+    {
+     "yazi": "İstanbul 15, Ankara 10, İzmir 17 derece. Pazartesi yağış Marmara’ya ve Ankara’ya da ulaşıyor.",
+     "oku": "İstanbul on beş, Ankara on, İzmir on yedi derece. Pazartesi yağış Marmara'ya ve Ankara'ya da ulaşıyor."
+    }
+   ],
+   "sosyal": [
+    {
+     "yazi": "3 Ocak’ta Kuzey Ege’de fırtına, iç bölgelerde sis ve buzlanma var.",
+     "oku": "Üç Ocak'ta Kuzey Ege'de fırtına, iç bölgelerde sis ve buzlanma var."
+    },
+    {
+     "yazi": "İstanbul 15, Ankara 10, İzmir 17 derece.",
+     "oku": "İstanbul on beş, Ankara on, İzmir on yedi derece."
+    }
+   ],
+   "kaynak": [
+    [
+     "Doğayı Dinle",
+     "https://www.dogayidinle.com/cevre-ve-iklim/3-ocak-hava-durumu-istanbul-ankara-izmir-ve-turkiye-genelinde-saganak-firtina-ve-don-uyarisi/11262"
+    ],
+    [
+     "Takvim",
+     "https://www.takvim.com.tr/meteoroloji/2027/01/02/meteorolojiden-2-6-ocak-hava-tahmin-raporu-kar-yagisina-dikkat"
+    ]
+   ],
+   "reels": "3 Ocak'ın havası: Kuzey Ege'de fırtına, iç bölgelerde sis ve buzlanma. İstanbul 15, Ankara 10, İzmir 17 derece.\n\nAtkısız sokağa çıkan arkadaşını etiketle.\n\n#90lar #nostalji #havadurumu #pazar",
+   "x_video": "3 Ocak'ın hava durumu, 1992 haritasıyla:",
+   "x_metin": [
+    "3 Ocak'ta hava:\n\nİstanbul 15°\nAnkara 10°\nİzmir 17°\nAntalya 18°\nAdana 18°\n\nEge kıyılarında kuvvetli yağış uyarısı 10.00'a kadar. Kuzey Ege'de fırtına, iç bölgelerde sis ve buzlanma bekleniyor.",
+    "3 Ocak'ta İzmir 17 derece, Erzurum gündüz bile eksi 5. Pazar günü sizin orada soba havası mı, balkon havası mı?"
+   ]
+  }
+ ],
+ "reels_genel": "2 Ocak 2027'nin akşam haberleri 1992'de yayınlansaydı?\n\nBu bülteni hatırlayan birini etiketle. Sıradaki haberi sen seç.\n\n#90lar #nostalji #retro #haber #2027",
+ "x_video_genel": "2 Ocak 2027'nin akşam haberleri, 1992 ekranında:",
+ "x_genel": [
+  "2 Ocak akşamı, kısa özet:\n\n• Motorine 5 Ocak'ta 1,66 lira zam bekleniyor (sektör kaynakları)\n• Emekli ve memur zammı 4 Ocak'ta netleşiyor\n• Richarlison, Trabzonspor'a imza attı\n• 3 Ocak'ta Kuzey Ege'de fırtına bekleniyor",
+  "Cumartesi akşamı sizin evde haberlerden sonra ne izlenirdi?"
+ ],
+ "gonderi_genel": "2 Ocak 2027'nin akşam haberleri, 1992 ekranında. Kaydır:\n\n• Sektör kaynakları 5 Ocak'ta motorine 1,66 lira zam bekliyor\n• Emekli ve memur zammı 4 Ocak'ta netleşiyor\n• Euro 55,30, dolar 51,84 lira\n• Richarlison, Trabzonspor'a imza attı\n• 3 Ocak'ta Kuzey Ege'de fırtına, iç bölgelerde sis ve buzlanma bekleniyor\n\nHangi haberi 1992'den izleyelim? Yorumlara yaz.\n\nYatırım tavsiyesi değildir.\n\n#90lar #nostalji #retro #haber #2027"
+}
